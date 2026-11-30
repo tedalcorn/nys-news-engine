@@ -1,7 +1,7 @@
 {
- "last_run": "2026-11-30 05:07 UTC",
- "last_run_iso": "2026-11-30T05:00:50Z",
- "total": 28052,
+ "last_run": "2026-11-30 05:36 UTC",
+ "last_run_iso": "2026-11-30T05:30:44Z",
+ "total": 28086,
  "sources": {
   "New York Focus": "ok 50",
   "City & State": "ok 14",
@@ -22,22 +22,22 @@
   "NY Post Politics": "ok 3",
   "NY Post Metro": "ok 2",
   "The City": "ok 4",
-  "Wall Street Journal": "ok 2",
+  "Wall Street Journal": "ERROR HTTPError: HTTP Error 503: ",
   "Buffalo News": "ok 2",
   "Buffalo News (gnews)": "ok 0",
-  "Syracuse.com": "ok 3",
+  "Syracuse.com": "ok 4",
   "Politico (gnews)": "ok 1",
   "amNY": "ok 0",
   "Documented": "ok 1",
   "Streetsblog NYC": "ok 4",
   "Chalkbeat New York": "ok 14",
   "Reinvent Albany": "ok 10",
-  "Fiscal Policy Institute": "ERROR ReadTimeout: HTTPSConnectionPool(host='fiscalpolicy.org', port=443): Read timed out. (read timeout=25)",
+  "Fiscal Policy Institute": "ERROR HTTPError: 404 Client Error: Not Found for url: https://fiscalpolicy.org/feed",
   "Empire Center": "ok 8",
   "Citizens Budget Commission": "ok 1",
   "Citizens Union": "ok 10",
   "Governor's Office": "ok 14",
-  "Attorney General": "ok 1 new of 25 listed",
+  "Attorney General": "ok 2 new of 25 listed",
   "Comptroller": "ok 2 new of 18 listed",
   "Assembly Speaker": "ok 0 new of 302 listed",
   "Senate Majority Leader": "ok 0 new of 4 listed",
@@ -53,7 +53,7 @@
   "Rochester First": "ok 24",
   "WXXI News": "ok 10",
   "FingerLakes1": "ok 27",
-  "Finger Lakes Daily News": "ok 9",
+  "Finger Lakes Daily News": "ok 10",
   "The Daily News (Batavia)": "ok 12",
   "Rochester Beacon": "ok 10",
   "WBNG": "ok 15",
@@ -70,16 +70,16 @@
   "Cortland Standard": "ok 8",
   "WKTV": "ok 25",
   "Rome Sentinel": "ok 28",
-  "The Daily Star (Oneonta)": "ok 7",
+  "The Daily Star (Oneonta)": "ok 4",
   "WIBX": "ok 34",
-  "WWNY": "ok 14",
-  "Watertown Daily Times": "ok 13",
+  "WWNY": "ok 15",
+  "Watertown Daily Times": "ok 12",
   "Press-Republican": "ok 38",
   "NBC5 Plattsburgh": "ok 17",
   "Adirondack Explorer": "ok 8",
   "WTEN News10": "ok 36",
   "WNYT": "ok 20",
-  "Daily Gazette": "ok 8",
+  "Daily Gazette": "ok 6",
   "Troy Record": "ok 7",
   "Post-Star": "ok 18",
   "WAMC": "ok 11",
@@ -99,15 +99,15 @@
   "Long Island Business News": "ok 1",
   "RiverheadLOCAL": "ok 10",
   "27east": "ok 20",
-  "Google News: local outlets 1": "ok 80",
-  "Google News: local outlets 2": "ok 68",
+  "Google News: local outlets 1": "ok 78",
+  "Google News: local outlets 2": "ok 69",
   "Google News: local outlets 3": "ok 72",
-  "Google News: local outlets 4": "ok 30",
+  "Google News: local outlets 4": "ok 10",
   "Google News: Hochul": "ok 25",
-  "Google News: Legislature": "ok 57",
+  "Google News: Legislature": "ok 47",
   "Google News: Courts & statewide officials": "ok 13",
   "Google News: State agencies": "ok 3",
-  "Google News: Lawmakers": "ok 15"
+  "Google News: Lawmakers": "ok 11"
  },
  "outlets": [
   "- Emerson Polling",
@@ -170,6 +170,7 @@
   "BBC",
   "BIN: Black Information Network",
   "BK Reader",
+  "BKReader",
   "Balkanweb.com",
   "Baller Alert",
   "Baltimore Jewish Times",
@@ -205,6 +206,7 @@
   "Brick Underground",
   "Brief IA",
   "Briefs Finance",
+  "Broncos Wire",
   "Bronx Times",
   "Brooklyn Eagle",
   "Brooklyn Paper",
@@ -328,6 +330,7 @@
   "Finger Lakes Daily News",
   "Finger Lakes Times",
   "FingerLakes1",
+  "Fingerlakes1.com",
   "Fiscal Policy Institute",
   "Flack Broadcasting",
   "FlipItMoney",
@@ -900,7 +903,6 @@
   "WIRED",
   "WIVB",
   "WIVT Binghamton",
-  "WJAR",
   "WKBW",
   "WKMG",
   "WKRC",
@@ -912,6 +914,7 @@
   "WNYC",
   "WNYT",
   "WOWT",
+  "WPDE",
   "WQOW",
   "WRFA-LP 107.9 FM",
   "WRGB",
@@ -935,7 +938,6 @@
   "WWLP",
   "WWNY",
   "WXHC.com",
-  "WXLV",
   "WXXI News",
   "Wall Street Journal",
   "Washington Examiner",
@@ -1151,12 +1153,12 @@
  ],
  "paywall": {
   "hard": 2028,
-  "free": 15863,
-  "unknown": 10041,
+  "free": 15873,
+  "unknown": 10065,
   "metered": 91,
   "null": 29
  },
- "extracted": 25790,
+ "extracted": 25807,
  "runner": "pi",
  "per_day": {
   "2026-11-17": {
@@ -1189,7 +1191,7 @@
   },
   "2026-11-24": {
    "stories": 1305,
-   "official": 13
+   "official": 14
   },
   "2026-11-25": {
    "stories": 1088,
@@ -1204,22 +1206,22 @@
    "official": 7
   },
   "2026-11-28": {
-   "stories": 495,
+   "stories": 494,
    "official": 1
   },
   "2026-11-29": {
-   "stories": 350,
+   "stories": 357,
    "official": 0
   },
   "2026-11-30": {
-   "stories": 16,
+   "stories": 26,
    "official": 0
   }
  },
- "grouped_stories": 869,
+ "grouped_stories": 866,
  "gates": {
   "politics: mayor": 45,
-  "Lawmakers sweep": 37,
+  "Lawmakers sweep": 36,
   "suny": 35,
   "politics: politic": 29,
   "letitia james": 26,
@@ -1228,28 +1230,28 @@
   "state police": 24,
   "politics: judge": 18,
   "department of environmental conservation": 18,
-  "politics: campaign": 15,
+  "politics: campaign": 14,
   "new york law": 13,
-  "politics: legislation": 12,
   "politics: city council": 12,
-  "politics: lawmaker": 11,
+  "politics: legislation": 11,
+  "politics: lawmaker": 10,
   "department of health": 10,
   "politics: statewide": 10,
-  "politics: democrat": 10,
   "court of appeals": 9,
+  "politics: democrat": 9,
   "politics: republican": 8,
   "politics: lawsuit": 7,
   "state grant": 7,
   "politics: elected": 7,
   "thruway": 6,
-  "Courts & statewide officials sweep": 5,
+  "Courts & statewide officials sweep": 6,
   "medicaid": 5,
   "politics: appeals court": 5,
   "politics: congress": 5,
   "state officials": 4,
   "politics: gop": 4,
-  "politics: council member": 4,
   "dinapoli": 4,
+  "politics: council member": 4,
   "adirondack park agency": 4,
   "politics: county executive": 4,
   "nyserda": 4,
@@ -1265,7 +1267,6 @@
   "politics: siena": 3,
   "unconstitutional": 2,
   "ny attorney general": 2,
-  "attorney general james": 2,
   "politics: candidate": 2,
   "new york attorney general": 2,
   "politics: voters": 2,
@@ -1281,31 +1282,32 @@
   "politics: blue wave": 1,
   "state attorney general": 1,
   "board of regents": 1,
+  "attorney general james": 1,
   "politics: turnout": 1
  },
- "unresolved_links": 54,
+ "unresolved_links": 71,
  "summaries": {
-  "total": 24566,
-  "og": 5899,
-  "none": 3486
+  "total": 24579,
+  "og": 5902,
+  "none": 3507
  },
  "llm": {
   "model": "claude-haiku-5-5",
-  "calls": 5051,
-  "items": 100405,
-  "cost_usd": 3.306,
-  "last": "2026-11-30T05:00:50Z",
+  "calls": 5055,
+  "items": 100488,
+  "cost_usd": 3.3083,
+  "last": "2026-11-30T05:30:44Z",
   "week": {
-   "classified": 6087,
+   "classified": 6093,
    "unclassified": 0,
    "types": {
-    "other": 3101,
-    "local": 856,
-    "blotter": 834,
-    "national": 497,
-    "policy": 488,
-    "announcement": 258,
-    "campaign": 53
+    "other": 3112,
+    "local": 861,
+    "blotter": 827,
+    "national": 496,
+    "policy": 485,
+    "announcement": 260,
+    "campaign": 52
    },
    "investigative": 33
   },
@@ -1402,11 +1404,11 @@
     "cost_usd": 0.110916
    },
    "2026-11-30": {
-    "calls": 39,
-    "items": 822,
-    "input_tokens": 189889,
-    "output_tokens": 27154,
-    "cost_usd": 0.02571
+    "calls": 43,
+    "items": 905,
+    "input_tokens": 209710,
+    "output_tokens": 29238,
+    "cost_usd": 0.027945
    }
   }
  },
@@ -1423,21 +1425,21 @@
   "Long Island"
  ],
  "local": {
-  "local_outlet": 5231,
-  "local_story": 5081,
-  "with_region": 5690
+  "local_outlet": 5217,
+  "local_story": 5091,
+  "with_region": 5697
  },
  "region_counts": {
-  "New York City": 972,
-  "Finger Lakes": 824,
-  "North Country": 556,
-  "Mid-Hudson": 552,
-  "Capital Region": 760,
-  "Western New York": 460,
+  "New York City": 970,
+  "Finger Lakes": 817,
+  "North Country": 555,
+  "Mid-Hudson": 551,
+  "Capital Region": 758,
   "Mohawk Valley": 415,
-  "Southern Tier": 414,
+  "Western New York": 459,
+  "Southern Tier": 415,
   "Long Island": 235,
-  "Central New York": 373
+  "Central New York": 375
  },
  "zm_only": 98
 }
