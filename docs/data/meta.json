@@ -1,20 +1,20 @@
 {
- "last_run": "2026-12-05 09:38 UTC",
- "last_run_iso": "2026-12-05T09:30:47Z",
- "total": 33887,
+ "last_run": "2026-12-05 10:08 UTC",
+ "last_run_iso": "2026-12-05T10:00:53Z",
+ "total": 33908,
  "sources": {
   "New York Focus": "ok 50",
   "City & State": "ok 15",
-  "City & State (gnews)": "ok 10",
+  "City & State (gnews)": "ok 8",
   "Politico NY Playbook": "ok 21",
   "Times Union": "ok 10",
   "NY State of Politics": "ok 6",
-  "Newsday": "ERROR HTTPError: HTTP Error 503: ",
+  "Newsday": "ok 6",
   "Daily News": "ok 6",
   "Times Union (gnews)": "ok 5",
   "Newsday (gnews)": "ok 3",
   "Daily News (gnews)": "ok 3",
-  "Politico": "ERROR HTTPError: HTTP Error 429: ",
+  "Politico": "ok 5",
   "Gotham Gazette": "ok 0",
   "Gothamist": "ok 14",
   "New York Times": "ok 5",
@@ -34,10 +34,10 @@
   "Reinvent Albany": "ok 10",
   "Fiscal Policy Institute": "ERROR HTTPError: 404 Client Error: Not Found for url: https://fiscalpolicy.org/feed",
   "Empire Center": "ok 8",
-  "Citizens Budget Commission": "ok 1",
+  "Citizens Budget Commission": "ERROR HTTPError: HTTP Error 429: ",
   "Citizens Union": "ok 10",
   "Governor's Office": "ok 16",
-  "Attorney General": "ok 3 new of 25 listed",
+  "Attorney General": "ok 4 new of 25 listed",
   "Comptroller": "ok 2 new of 18 listed",
   "Assembly Speaker": "ok 0 new of 305 listed",
   "Senate Majority Leader": "ok 0 new of 3 listed",
@@ -59,15 +59,15 @@
   "WBNG": "ok 19",
   "WIVT Binghamton": "ok 47",
   "WICZ": "ok 13",
-  "WENY": "ok 1",
+  "WENY": "ok 0",
   "WETM": "ok 7",
   "Ithaca Voice": "ok 9",
   "Ithaca Times": "ok 30",
   "WSYR": "ok 19",
   "Oswego County News Now": "ok 1",
   "Central Current": "ok 10",
-  "The Citizen (Auburn)": "ok 1",
-  "Cortland Standard": "ok 0",
+  "The Citizen (Auburn)": "ok 3",
+  "Cortland Standard": "ok 1",
   "WKTV": "ok 26",
   "Rome Sentinel": "ok 28",
   "The Daily Star (Oneonta)": "ok 17",
@@ -79,9 +79,9 @@
   "Adirondack Explorer": "ok 9",
   "WTEN News10": "ok 45",
   "WNYT": "ok 24",
-  "Daily Gazette": "ok 4",
+  "Daily Gazette": "ok 0",
   "Troy Record": "ok 1",
-  "Post-Star": "ok 1",
+  "Post-Star": "ok 2",
   "WAMC": "ok 9",
   "Hudson Valley One": "ok 17",
   "Yonkers Times": "ok 45",
@@ -100,14 +100,14 @@
   "RiverheadLOCAL": "ok 10",
   "27east": "ok 31",
   "Google News: local outlets 1": "ok 86",
-  "Google News: local outlets 2": "ok 73",
+  "Google News: local outlets 2": "ok 74",
   "Google News: local outlets 3": "ok 83",
-  "Google News: local outlets 4": "ok 16",
+  "Google News: local outlets 4": "ok 15",
   "Google News: Hochul": "ok 95",
-  "Google News: Legislature": "ok 43",
+  "Google News: Legislature": "ok 45",
   "Google News: Courts & statewide officials": "ok 11",
-  "Google News: State agencies": "ok 3",
-  "Google News: Lawmakers": "ok 23"
+  "Google News: State agencies": "ok 2",
+  "Google News: Lawmakers": "ok 22"
  },
  "outlets": [
   "- Emerson Polling",
@@ -431,6 +431,7 @@
   "K-12 Dive",
   "K1025",
   "KAKE",
+  "KATU",
   "KBAK",
   "KDBC",
   "KEYE",
@@ -438,6 +439,7 @@
   "KLTV.com",
   "KMTR",
   "KOKH",
+  "KOMO",
   "KPAX News",
   "KRCR",
   "KSL News",
@@ -467,11 +469,13 @@
   "Le\u00b7gal In\u00b7sur\u00b7rec\u00b7tion",
   "Limapagi",
   "LiveNOW from FOX",
+  "Livingston County News",
   "Local 3 News",
   "Lohud",
   "Lohud.com",
   "Lokmat Times",
   "Long Island Business News",
+  "Long Island Life & Politics",
   "Long Island Press",
   "LongIsland.com",
   "Los Angeles Times",
@@ -524,6 +528,7 @@
   "NBC5 Plattsburgh",
   "NCPR: North Country Public Radio",
   "NDTV",
+  "NEWS10 ABC",
   "NH Journal",
   "NJ.com",
   "NPR",
@@ -927,8 +932,8 @@
   "WIRED",
   "WIVB",
   "WIVB News 4",
-  "WIVT - News 34",
   "WIVT Binghamton",
+  "WJAR",
   "WKBW",
   "WKMG",
   "WKRC",
@@ -939,6 +944,7 @@
   "WNY Labor Today",
   "WNYC",
   "WNYT",
+  "WOAI",
   "WOWT",
   "WQOW",
   "WRFA-LP 107.9 FM",
@@ -1181,21 +1187,21 @@
   "NY Assembly"
  ],
  "paywall": {
-  "hard": 2329,
-  "free": 19437,
-  "unknown": 11978,
+  "hard": 2328,
+  "free": 19431,
+  "unknown": 12006,
   "metered": 114,
   "null": 29
  },
- "extracted": 31630,
+ "extracted": 31627,
  "runner": "pi",
  "per_day": {
   "2026-11-22": {
-   "stories": 408,
+   "stories": 409,
    "official": 2
   },
   "2026-11-23": {
-   "stories": 1297,
+   "stories": 1298,
    "official": 21
   },
   "2026-11-24": {
@@ -1211,11 +1217,11 @@
    "official": 0
   },
   "2026-11-27": {
-   "stories": 914,
+   "stories": 915,
    "official": 12
   },
   "2026-11-28": {
-   "stories": 501,
+   "stories": 502,
    "official": 1
   },
   "2026-11-29": {
@@ -1235,44 +1241,44 @@
    "official": 15
   },
   "2026-12-03": {
-   "stories": 1228,
+   "stories": 1226,
    "official": 13
   },
   "2026-12-04": {
-   "stories": 1120,
-   "official": 10
+   "stories": 1115,
+   "official": 11
   },
   "2026-12-05": {
-   "stories": 47,
+   "stories": 57,
    "official": 0
   }
  },
- "grouped_stories": 986,
+ "grouped_stories": 985,
  "gates": {
   "politics: mayor": 73,
   "suny": 42,
   "politics: democrat": 33,
   "politics: city council": 32,
   "politics: mamdani": 29,
-  "letitia james": 25,
+  "letitia james": 24,
   "politics: politic": 20,
   "politics: law": 19,
   "politics: lawsuit": 18,
   "medicaid": 18,
+  "Lawmakers sweep": 18,
   "politics: campaign": 18,
   "state police": 18,
-  "Lawmakers sweep": 17,
   "thruway": 16,
   "state grant": 16,
   "politics: judge": 13,
   "unconstitutional": 13,
   "dinapoli": 13,
   "politics: lawmaker": 12,
-  "politics: republican": 11,
-  "politics: election": 10,
   "politics: congress": 10,
   "second amendment": 10,
+  "politics: republican": 10,
   "politics: statewide": 9,
+  "politics: election": 9,
   "department of health": 9,
   "state officials": 8,
   "politics: state's": 8,
@@ -1290,12 +1296,12 @@
   "state sen.": 4,
   "state senator": 4,
   "politics: gop": 4,
-  "attorney general james": 4,
   "appellate division": 4,
   "state ban": 4,
   "board of elections": 4,
   "nyserda": 4,
   "politics: primary": 4,
+  "attorney general james": 3,
   "politics: federal judge": 2,
   "new york attorney general": 2,
   "public service commission": 2,
@@ -1317,29 +1323,29 @@
   "adirondack park agency": 1,
   "politics: appeals court": 1
  },
- "unresolved_links": 67,
+ "unresolved_links": 87,
  "summaries": {
-  "total": 30169,
-  "og": 6809,
-  "none": 3718
+  "total": 30170,
+  "og": 6806,
+  "none": 3738
  },
  "llm": {
   "model": "claude-haiku-5-5",
-  "calls": 6106,
-  "items": 123703,
-  "cost_usd": 4.0527,
-  "last": "2026-12-05T09:30:47Z",
+  "calls": 6111,
+  "items": 123805,
+  "cost_usd": 4.0563,
+  "last": "2026-12-05T10:00:53Z",
   "week": {
-   "classified": 7004,
+   "classified": 7006,
    "unclassified": 0,
    "types": {
-    "other": 3087,
-    "local": 1168,
-    "blotter": 1083,
-    "national": 755,
-    "policy": 586,
-    "announcement": 259,
-    "campaign": 66
+    "other": 3094,
+    "local": 1166,
+    "blotter": 1084,
+    "national": 750,
+    "policy": 589,
+    "announcement": 258,
+    "campaign": 65
    },
    "investigative": 41
   },
@@ -1436,11 +1442,11 @@
     "cost_usd": 0.144252
    },
    "2026-12-05": {
-    "calls": 81,
-    "items": 1710,
-    "input_tokens": 399010,
-    "output_tokens": 57936,
-    "cost_usd": 0.053543
+    "calls": 86,
+    "items": 1812,
+    "input_tokens": 422884,
+    "output_tokens": 62421,
+    "cost_usd": 0.057095
    }
   }
  },
@@ -1457,20 +1463,20 @@
   "Long Island"
  ],
  "local": {
-  "local_outlet": 6119,
-  "local_story": 5911,
-  "with_region": 6667
+  "local_outlet": 6116,
+  "local_story": 5916,
+  "with_region": 6671
  },
  "region_counts": {
-  "Mid-Hudson": 528,
-  "Finger Lakes": 982,
-  "New York City": 1166,
-  "Western New York": 496,
-  "Central New York": 468,
+  "Mid-Hudson": 517,
+  "Finger Lakes": 981,
+  "New York City": 1163,
+  "Western New York": 497,
+  "Central New York": 470,
   "Mohawk Valley": 528,
-  "Capital Region": 861,
-  "Long Island": 276,
-  "North Country": 659,
+  "Capital Region": 858,
+  "Long Island": 275,
+  "North Country": 661,
   "Southern Tier": 532
  },
  "zm_only": 126
