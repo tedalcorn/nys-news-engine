@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-05 19:37 UTC",
- "last_run_iso": "2026-12-05T19:30:32Z",
- "total": 33978,
+ "last_run": "2026-12-05 20:08 UTC",
+ "last_run_iso": "2026-12-05T20:00:33Z",
+ "total": 33999,
  "sources": {
   "New York Focus": "ok 50",
   "City & State": "ok 15",
@@ -12,7 +12,7 @@
   "Newsday": "ok 5",
   "Daily News": "ok 5",
   "Times Union (gnews)": "ok 3",
-  "Newsday (gnews)": "ERROR HTTPError: HTTP Error 503: ",
+  "Newsday (gnews)": "ok 2",
   "Daily News (gnews)": "ok 3",
   "Politico": "ok 3",
   "Gotham Gazette": "ok 0",
@@ -26,7 +26,7 @@
   "Buffalo News": "ok 1",
   "Buffalo News (gnews)": "ok 1",
   "Syracuse.com": "ok 12",
-  "Politico (gnews)": "ok 3",
+  "Politico (gnews)": "ERROR HTTPError: HTTP Error 503: ",
   "amNY": "ok 1",
   "Documented": "ok 0",
   "Streetsblog NYC": "ok 3",
@@ -43,7 +43,7 @@
   "Senate Majority Leader": "ok 0 new of 3 listed",
   "NY Senate": "ok 6",
   "NYC Mayor": "ok 0 new",
-  "WIVB": "ok 10",
+  "WIVB": "ok 9",
   "WKBW": "ok 28",
   "Investigative Post": "ok 9",
   "Niagara Gazette": "ok 26",
@@ -60,7 +60,7 @@
   "WIVT Binghamton": "ok 47",
   "WICZ": "ok 12",
   "WENY": "ok 0",
-  "WETM": "ok 2",
+  "WETM": "ok 3",
   "Ithaca Voice": "ok 9",
   "Ithaca Times": "ok 30",
   "WSYR": "ok 24",
@@ -73,41 +73,41 @@
   "The Daily Star (Oneonta)": "ok 13",
   "WIBX": "ok 34",
   "WWNY": "ok 13",
-  "Watertown Daily Times": "ok 2",
+  "Watertown Daily Times": "ok 3",
   "Press-Republican": "ok 35",
-  "NBC5 Plattsburgh": "ok 18",
+  "NBC5 Plattsburgh": "ok 17",
   "Adirondack Explorer": "ok 10",
   "WTEN News10": "ok 41",
   "WNYT": "ok 24",
   "Daily Gazette": "ok 0",
   "Troy Record": "ok 4",
-  "Post-Star": "ok 22",
+  "Post-Star": "ok 21",
   "WAMC": "ok 9",
   "Hudson Valley One": "ok 17",
   "Yonkers Times": "ok 44",
   "The Examiner News": "ok 10",
-  "Staten Island Advance": "ok 16",
+  "Staten Island Advance": "ok 17",
   "QNS": "ok 18",
   "BK Reader": "ok 16",
   "Bronx Times": "ok 10",
   "West Side Rag": "ok 13",
-  "PIX11": "ok 7",
+  "PIX11": "ok 8",
   "ABC7 New York": "ok 15",
   "NBC New York": "ok 34",
   "Long Island Press": "ok 9",
   "LI Life & Politics": "ok 10",
   "Long Island Business News": "ok 10",
   "RiverheadLOCAL": "ok 10",
-  "27east": "ok 22",
+  "27east": "ok 21",
   "Google News: local outlets 1": "ok 87",
-  "Google News: local outlets 2": "ok 65",
+  "Google News: local outlets 2": "ok 64",
   "Google News: local outlets 3": "ok 80",
-  "Google News: local outlets 4": "ok 16",
+  "Google News: local outlets 4": "ok 17",
   "Google News: Hochul": "ok 88",
-  "Google News: Legislature": "ok 39",
+  "Google News: Legislature": "ok 40",
   "Google News: Courts & statewide officials": "ok 10",
   "Google News: State agencies": "ok 1",
-  "Google News: Lawmakers": "ok 19"
+  "Google News: Lawmakers": "ok 20"
  },
  "outlets": [
   "- Emerson Polling",
@@ -525,7 +525,6 @@
   "NBC5 Plattsburgh",
   "NCPR: North Country Public Radio",
   "NDTV",
-  "NEWS10 ABC",
   "NH Journal",
   "NJ.com",
   "NPR",
@@ -928,7 +927,7 @@
   "WION",
   "WIRED",
   "WIVB",
-  "WIVB News 4",
+  "WIVT - News 34",
   "WIVT Binghamton",
   "WJAR",
   "WKBW",
@@ -1183,13 +1182,13 @@
   "NY Assembly"
  ],
  "paywall": {
-  "hard": 2327,
-  "free": 19498,
-  "unknown": 12010,
-  "metered": 114,
+  "hard": 2323,
+  "free": 19501,
+  "unknown": 12031,
+  "metered": 115,
   "null": 29
  },
- "extracted": 31722,
+ "extracted": 31725,
  "runner": "pi",
  "per_day": {
   "2026-11-22": {
@@ -1237,19 +1236,19 @@
    "official": 15
   },
   "2026-12-03": {
-   "stories": 1230,
+   "stories": 1231,
    "official": 13
   },
   "2026-12-04": {
-   "stories": 1128,
-   "official": 11
+   "stories": 1132,
+   "official": 12
   },
   "2026-12-05": {
-   "stories": 309,
+   "stories": 321,
    "official": 0
   }
  },
- "grouped_stories": 987,
+ "grouped_stories": 990,
  "gates": {
   "politics: mayor": 72,
   "suny": 42,
@@ -1270,8 +1269,8 @@
   "unconstitutional": 14,
   "politics: lawmaker": 13,
   "dinapoli": 12,
-  "politics: election": 10,
   "politics: congress": 10,
+  "politics: election": 9,
   "second amendment": 9,
   "politics: republican": 9,
   "department of health": 9,
@@ -1287,8 +1286,8 @@
   "politics: council member": 6,
   "state funding": 6,
   "department of environmental conservation": 6,
-  "state ban": 5,
   "state senator": 5,
+  "state ban": 5,
   "senate district": 5,
   "politics: gop": 4,
   "attorney general james": 4,
@@ -1320,28 +1319,28 @@
   "adirondack park agency": 1,
   "politics: appeals court": 1
  },
- "unresolved_links": 63,
+ "unresolved_links": 81,
  "summaries": {
-  "total": 30260,
+  "total": 30262,
   "og": 6804,
-  "none": 3718
+  "none": 3737
  },
  "llm": {
   "model": "claude-haiku-5-5",
-  "calls": 6188,
-  "items": 125500,
-  "cost_usd": 4.1099,
-  "last": "2026-12-05T19:30:32Z",
+  "calls": 6192,
+  "items": 125594,
+  "cost_usd": 4.1124,
+  "last": "2026-12-05T20:00:33Z",
   "week": {
-   "classified": 7014,
+   "classified": 7046,
    "unclassified": 0,
    "types": {
-    "other": 3072,
+    "other": 3095,
     "local": 1176,
-    "blotter": 1117,
-    "national": 746,
-    "policy": 587,
-    "announcement": 253,
+    "blotter": 1115,
+    "national": 756,
+    "policy": 589,
+    "announcement": 252,
     "campaign": 63
    },
    "investigative": 41
@@ -1439,11 +1438,11 @@
     "cost_usd": 0.144252
    },
    "2026-12-05": {
-    "calls": 163,
-    "items": 3507,
-    "input_tokens": 806584,
-    "output_tokens": 122859,
-    "cost_usd": 0.110776
+    "calls": 167,
+    "items": 3601,
+    "input_tokens": 826490,
+    "output_tokens": 125293,
+    "cost_usd": 0.113195
    }
   }
  },
@@ -1460,21 +1459,21 @@
   "Long Island"
  ],
  "local": {
-  "local_outlet": 6132,
-  "local_story": 5950,
-  "with_region": 6696
+  "local_outlet": 6160,
+  "local_story": 5983,
+  "with_region": 6728
  },
  "region_counts": {
-  "Mid-Hudson": 529,
-  "Finger Lakes": 995,
-  "New York City": 1171,
-  "Western New York": 505,
-  "Long Island": 285,
+  "Mid-Hudson": 528,
+  "Finger Lakes": 997,
+  "Mohawk Valley": 531,
+  "New York City": 1177,
+  "Western New York": 506,
   "Central New York": 476,
-  "Mohawk Valley": 529,
   "North Country": 663,
-  "Capital Region": 858,
-  "Southern Tier": 526
+  "Capital Region": 859,
+  "Long Island": 284,
+  "Southern Tier": 529
  },
  "zm_only": 125
 }
