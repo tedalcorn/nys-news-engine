@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-06 08:07 UTC",
- "last_run_iso": "2026-12-06T08:01:22Z",
- "total": 33923,
+ "last_run": "2026-12-06 08:37 UTC",
+ "last_run_iso": "2026-12-06T08:30:41Z",
+ "total": 33899,
  "sources": {
   "New York Focus": "ok 50",
   "City & State": "ok 15",
@@ -18,12 +18,12 @@
   "Gotham Gazette": "ok 0",
   "Gothamist": "ok 14",
   "New York Times": "ok 4",
-  "New York Times (nyt)": "ok 17",
+  "New York Times (nyt)": "ok 18",
   "NY Post Politics": "ok 2",
-  "NY Post Metro": "ok 2",
+  "NY Post Metro": "ok 1",
   "The City": "ok 3",
   "Wall Street Journal": "ok 1",
-  "Buffalo News": "ERROR HTTPError: HTTP Error 503: ",
+  "Buffalo News": "ok 1",
   "Buffalo News (gnews)": "ok 1",
   "Syracuse.com": "ok 11",
   "Politico (gnews)": "ok 1",
@@ -101,8 +101,8 @@
   "27east": "ok 20",
   "Google News: local outlets 1": "ok 88",
   "Google News: local outlets 2": "ok 72",
-  "Google News: local outlets 3": "ok 75",
-  "Google News: local outlets 4": "ok 15",
+  "Google News: local outlets 3": "ok 74",
+  "Google News: local outlets 4": "ok 14",
   "Google News: Hochul": "ok 75",
   "Google News: Legislature": "ok 34",
   "Google News: Courts & statewide officials": "ok 7",
@@ -363,6 +363,7 @@
   "GV Wire",
   "Gay City News",
   "GeekWire",
+  "Giants Wire",
   "Gizmodo",
   "Globe Opinion | Substack",
   "Go Long | Tyler Dunne",
@@ -431,6 +432,7 @@
   "Just The News",
   "K-12 Dive",
   "K1025",
+  "KABB",
   "KAKE",
   "KBAK",
   "KDBC",
@@ -928,11 +930,9 @@
   "WION",
   "WIRED",
   "WIVB",
-  "WIVT - News 34",
+  "WIVB News 4",
   "WIVT Binghamton",
-  "WJAC",
   "WJAR",
-  "WJLA",
   "WKBW",
   "WKMG",
   "WKRC",
@@ -1185,13 +1185,13 @@
   "NY Assembly"
  ],
  "paywall": {
-  "hard": 2318,
-  "free": 19484,
-  "unknown": 11976,
+  "hard": 2322,
+  "free": 19490,
+  "unknown": 11942,
   "metered": 116,
   "null": 29
  },
- "extracted": 31652,
+ "extracted": 31661,
  "runner": "pi",
  "per_day": {
   "2026-11-23": {
@@ -1239,19 +1239,19 @@
    "official": 13
   },
   "2026-12-04": {
-   "stories": 1148,
-   "official": 11
+   "stories": 1150,
+   "official": 12
   },
   "2026-12-05": {
-   "stories": 454,
+   "stories": 456,
    "official": 0
   },
   "2026-12-06": {
-   "stories": 14,
+   "stories": 19,
    "official": 0
   }
  },
- "grouped_stories": 991,
+ "grouped_stories": 989,
  "gates": {
   "politics: mayor": 75,
   "suny": 41,
@@ -1264,16 +1264,16 @@
   "politics: lawsuit": 18,
   "politics: law": 18,
   "state police": 18,
-  "Lawmakers sweep": 17,
   "politics: campaign": 17,
   "thruway": 16,
+  "Lawmakers sweep": 16,
   "state grant": 16,
   "politics: judge": 14,
   "unconstitutional": 14,
   "politics: lawmaker": 12,
   "dinapoli": 12,
+  "politics: election": 10,
   "politics: congress": 10,
-  "politics: election": 9,
   "second amendment": 9,
   "politics: republican": 9,
   "department of health": 9,
@@ -1303,8 +1303,8 @@
   "politics: poll": 3,
   "politics: voters": 2,
   "new york attorney general": 2,
-  "politics: federal judge": 2,
   "public service commission": 2,
+  "politics: federal judge": 2,
   "state attorney general": 2,
   "state health department": 2,
   "state worker": 2,
@@ -1321,27 +1321,27 @@
   "politics: turnout": 1,
   "adirondack park agency": 1
  },
- "unresolved_links": 80,
+ "unresolved_links": 47,
  "summaries": {
-  "total": 30199,
-  "og": 6781,
-  "none": 3724
+  "total": 30205,
+  "og": 6787,
+  "none": 3694
  },
  "llm": {
   "model": "claude-haiku-5-5",
-  "calls": 6277,
-  "items": 127384,
-  "cost_usd": 4.1674,
-  "last": "2026-12-06T08:01:22Z",
+  "calls": 6280,
+  "items": 127436,
+  "cost_usd": 4.169,
+  "last": "2026-12-06T08:30:41Z",
   "week": {
-   "classified": 7067,
+   "classified": 7041,
    "unclassified": 0,
    "types": {
-    "other": 3096,
-    "local": 1186,
-    "blotter": 1113,
-    "national": 766,
-    "policy": 586,
+    "other": 3081,
+    "local": 1187,
+    "blotter": 1111,
+    "national": 755,
+    "policy": 587,
     "announcement": 253,
     "campaign": 67
    },
@@ -1440,11 +1440,11 @@
     "cost_usd": 0.130582
    },
    "2026-12-06": {
-    "calls": 60,
-    "items": 1254,
-    "input_tokens": 282877,
-    "output_tokens": 40280,
-    "cost_usd": 0.037703
+    "calls": 63,
+    "items": 1306,
+    "input_tokens": 296564,
+    "output_tokens": 41621,
+    "cost_usd": 0.039243
    }
   }
  },
@@ -1461,21 +1461,21 @@
   "Long Island"
  ],
  "local": {
-  "local_outlet": 6177,
-  "local_story": 6009,
-  "with_region": 6753
+  "local_outlet": 6164,
+  "local_story": 5981,
+  "with_region": 6727
  },
  "region_counts": {
   "Southern Tier": 533,
-  "Mid-Hudson": 519,
-  "Finger Lakes": 1007,
-  "Mohawk Valley": 530,
-  "New York City": 1182,
-  "Western New York": 503,
+  "Mid-Hudson": 523,
+  "Finger Lakes": 1008,
+  "Mohawk Valley": 531,
+  "New York City": 1181,
+  "Western New York": 502,
   "Capital Region": 867,
+  "Long Island": 288,
   "North Country": 673,
-  "Central New York": 475,
-  "Long Island": 287
+  "Central New York": 475
  },
  "zm_only": 125
 }
