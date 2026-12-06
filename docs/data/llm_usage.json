@@ -1,12 +1,12 @@
 {
  "model": "claude-haiku-5-5",
- "calls": 6339,
- "items": 128679,
- "input_tokens": 30194855,
- "output_tokens": 4521813,
- "cache_read_tokens": 13537680,
- "cache_write_tokens": 5776258,
- "cost_usd": 4.206582,
+ "calls": 6342,
+ "items": 128736,
+ "input_tokens": 30208465,
+ "output_tokens": 4523346,
+ "cache_read_tokens": 13544122,
+ "cache_write_tokens": 5779479,
+ "cost_usd": 4.20821,
  "by_day": {
   "2026-10-25": {
    "calls": 29,
@@ -303,12 +303,12 @@
    "cost_usd": 0.130582
   },
   "2026-12-06": {
-   "calls": 122,
-   "items": 2549,
-   "input_tokens": 577465,
-   "output_tokens": 80758,
-   "cost_usd": 0.076835
+   "calls": 125,
+   "items": 2606,
+   "input_tokens": 591075,
+   "output_tokens": 82291,
+   "cost_usd": 0.078463
   }
  },
- "last": "2026-12-06T17:30:32Z"
+ "last": "2026-12-06T18:00:51Z"
 }
