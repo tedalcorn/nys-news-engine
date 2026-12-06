@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-06 14:07 UTC",
- "last_run_iso": "2026-12-06T14:00:51Z",
- "total": 33830,
+ "last_run": "2026-12-06 14:37 UTC",
+ "last_run_iso": "2026-12-06T14:30:32Z",
+ "total": 33780,
  "sources": {
   "New York Focus": "ok 50",
   "City & State": "ok 15",
@@ -11,9 +11,9 @@
   "NY State of Politics": "ok 2",
   "Newsday": "ok 2",
   "Daily News": "ok 3",
-  "Times Union (gnews)": "ERROR HTTPError: HTTP Error 503: ",
+  "Times Union (gnews)": "ok 5",
   "Newsday (gnews)": "ok 3",
-  "Daily News (gnews)": "ok 3",
+  "Daily News (gnews)": "ERROR HTTPError: HTTP Error 503: ",
   "Politico": "ok 3",
   "Gotham Gazette": "ok 0",
   "Gothamist": "ok 14",
@@ -25,7 +25,7 @@
   "Wall Street Journal": "ok 1",
   "Buffalo News": "ok 2",
   "Buffalo News (gnews)": "ok 2",
-  "Syracuse.com": "ok 6",
+  "Syracuse.com": "ok 7",
   "Politico (gnews)": "ok 1",
   "amNY": "ok 1",
   "Documented": "ok 0",
@@ -41,12 +41,12 @@
   "Comptroller": "ok 2 new of 18 listed",
   "Assembly Speaker": "ok 0 new of 305 listed",
   "Senate Majority Leader": "ok 0 new of 3 listed",
-  "NY Senate": "ERROR HTTPError: HTTP Error 503: ",
+  "NY Senate": "ok 5",
   "NYC Mayor": "ok 0 new",
   "WIVB": "ok 8",
   "WKBW": "ok 28",
   "Investigative Post": "ok 9",
-  "Niagara Gazette": "ok 27",
+  "Niagara Gazette": "ok 26",
   "Post-Journal": "ok 5",
   "Olean Times Herald": "ok 26",
   "WHEC": "ok 8",
@@ -66,7 +66,7 @@
   "WSYR": "ok 25",
   "Oswego County News Now": "ok 2",
   "Central Current": "ok 10",
-  "The Citizen (Auburn)": "ok 11",
+  "The Citizen (Auburn)": "ok 10",
   "Cortland Standard": "ok 4",
   "WKTV": "ok 23",
   "Rome Sentinel": "ok 22",
@@ -77,11 +77,11 @@
   "Press-Republican": "ok 35",
   "NBC5 Plattsburgh": "ok 13",
   "Adirondack Explorer": "ok 9",
-  "WTEN News10": "ok 40",
+  "WTEN News10": "ok 38",
   "WNYT": "ok 24",
-  "Daily Gazette": "ok 0",
+  "Daily Gazette": "ok 1",
   "Troy Record": "ok 7",
-  "Post-Star": "ok 11",
+  "Post-Star": "ok 10",
   "WAMC": "ok 9",
   "Hudson Valley One": "ok 17",
   "Yonkers Times": "ok 45",
@@ -100,8 +100,8 @@
   "RiverheadLOCAL": "ok 10",
   "27east": "ok 20",
   "Google News: local outlets 1": "ok 91",
-  "Google News: local outlets 2": "ok 72",
-  "Google News: local outlets 3": "ok 68",
+  "Google News: local outlets 2": "ok 71",
+  "Google News: local outlets 3": "ok 69",
   "Google News: local outlets 4": "ok 14",
   "Google News: Hochul": "ok 73",
   "Google News: Legislature": "ok 33",
@@ -363,6 +363,7 @@
   "GV Wire",
   "Gay City News",
   "GeekWire",
+  "Giants Wire",
   "Gizmodo",
   "Globe Opinion | Substack",
   "Go Long | Tyler Dunne",
@@ -928,8 +929,9 @@
   "WION",
   "WIRED",
   "WIVB",
+  "WIVB News 4",
+  "WIVT - News 34",
   "WIVT Binghamton",
-  "WJAC",
   "WJAR",
   "WKBW",
   "WKMG",
@@ -942,7 +944,6 @@
   "WNYC",
   "WNYT",
   "WOWT",
-  "WPDE",
   "WPEC",
   "WQOW",
   "WRFA-LP 107.9 FM",
@@ -1186,12 +1187,12 @@
  ],
  "paywall": {
   "hard": 2325,
-  "free": 19424,
-  "unknown": 11936,
-  "metered": 116,
+  "free": 19401,
+  "unknown": 11908,
+  "metered": 117,
   "null": 29
  },
- "extracted": 31570,
+ "extracted": 31544,
  "runner": "pi",
  "per_day": {
   "2026-11-23": {
@@ -1239,7 +1240,7 @@
    "official": 13
   },
   "2026-12-04": {
-   "stories": 1169,
+   "stories": 1162,
    "official": 11
   },
   "2026-12-05": {
@@ -1247,24 +1248,24 @@
    "official": 0
   },
   "2026-12-06": {
-   "stories": 93,
+   "stories": 104,
    "official": 0
   }
  },
  "grouped_stories": 990,
  "gates": {
   "politics: mayor": 75,
-  "suny": 42,
+  "suny": 41,
   "politics: democrat": 39,
   "politics: city council": 32,
-  "politics: mamdani": 29,
+  "politics: mamdani": 28,
   "letitia james": 23,
   "politics: politic": 20,
   "medicaid": 19,
   "politics: lawsuit": 18,
   "politics: law": 18,
   "state police": 18,
-  "Lawmakers sweep": 17,
+  "Lawmakers sweep": 16,
   "politics: campaign": 16,
   "politics: judge": 15,
   "thruway": 15,
@@ -1272,8 +1273,8 @@
   "politics: lawmaker": 14,
   "unconstitutional": 14,
   "dinapoli": 12,
-  "politics: election": 10,
   "politics: congress": 10,
+  "politics: election": 9,
   "politics: republican": 9,
   "department of health": 9,
   "second amendment": 8,
@@ -1321,28 +1322,28 @@
   "politics: ordinance": 1,
   "adirondack park agency": 1
  },
- "unresolved_links": 69,
+ "unresolved_links": 45,
  "summaries": {
-  "total": 30115,
-  "og": 6781,
-  "none": 3715
+  "total": 30088,
+  "og": 6769,
+  "none": 3692
  },
  "llm": {
   "model": "claude-haiku-5-5",
-  "calls": 6317,
-  "items": 128211,
-  "cost_usd": 4.1922,
-  "last": "2026-12-06T14:00:51Z",
+  "calls": 6319,
+  "items": 128259,
+  "cost_usd": 4.1937,
+  "last": "2026-12-06T14:30:32Z",
   "week": {
-   "classified": 7058,
+   "classified": 7029,
    "unclassified": 0,
    "types": {
-    "other": 3089,
-    "local": 1184,
-    "blotter": 1116,
-    "national": 759,
-    "policy": 591,
-    "announcement": 252,
+    "other": 3069,
+    "local": 1185,
+    "blotter": 1110,
+    "national": 754,
+    "policy": 593,
+    "announcement": 251,
     "campaign": 67
    },
    "investigative": 42
@@ -1440,11 +1441,11 @@
     "cost_usd": 0.130582
    },
    "2026-12-06": {
-    "calls": 100,
-    "items": 2081,
-    "input_tokens": 471132,
-    "output_tokens": 65732,
-    "cost_usd": 0.062473
+    "calls": 102,
+    "items": 2129,
+    "input_tokens": 481503,
+    "output_tokens": 67028,
+    "cost_usd": 0.063949
    }
   }
  },
@@ -1461,21 +1462,21 @@
   "Long Island"
  ],
  "local": {
-  "local_outlet": 6165,
-  "local_story": 6000,
-  "with_region": 6742
+  "local_outlet": 6152,
+  "local_story": 5975,
+  "with_region": 6714
  },
  "region_counts": {
-  "Southern Tier": 534,
-  "Mid-Hudson": 528,
-  "Finger Lakes": 999,
+  "Southern Tier": 533,
+  "Mid-Hudson": 524,
+  "Finger Lakes": 997,
   "Mohawk Valley": 531,
   "New York City": 1183,
   "Western New York": 507,
-  "Capital Region": 870,
-  "North Country": 668,
+  "Capital Region": 872,
   "Long Island": 288,
-  "Central New York": 468
+  "North Country": 668,
+  "Central New York": 469
  },
- "zm_only": 123
+ "zm_only": 122
 }
