@@ -1,34 +1,34 @@
 {
- "last_run": "2026-12-07 10:38 UTC",
- "last_run_iso": "2026-12-07T10:30:49Z",
- "total": 33322,
+ "last_run": "2026-12-07 11:08 UTC",
+ "last_run_iso": "2026-12-07T11:00:32Z",
+ "total": 33347,
  "sources": {
   "New York Focus": "ok 50",
   "City & State": "ok 16",
-  "City & State (gnews)": "ERROR HTTPError: HTTP Error 503: ",
+  "City & State (gnews)": "ok 10",
   "Politico NY Playbook": "ok 21",
   "Times Union": "ok 2",
   "NY State of Politics": "ok 1",
-  "Newsday": "ok 5",
+  "Newsday": "ok 4",
   "Daily News": "ok 1",
   "Times Union (gnews)": "ok 2",
   "Newsday (gnews)": "ERROR HTTPError: HTTP Error 503: ",
   "Daily News (gnews)": "ok 1",
   "Politico": "ok 2",
-  "Gotham Gazette": "ok 0",
-  "Gothamist": "ok 14",
+  "Gotham Gazette": "ERROR HTTPError: HTTP Error 503: ",
+  "Gothamist": "ok 15",
   "New York Times": "ok 4",
   "New York Times (nyt)": "ok 22",
   "NY Post Politics": "ok 5",
-  "NY Post Metro": "ok 3",
+  "NY Post Metro": "ok 2",
   "The City": "ok 3",
-  "Wall Street Journal": "ok 0",
+  "Wall Street Journal": "ERROR HTTPError: HTTP Error 503: ",
   "Buffalo News": "ok 2",
-  "Buffalo News (gnews)": "ok 1",
+  "Buffalo News (gnews)": "ERROR HTTPError: HTTP Error 503: ",
   "Syracuse.com": "ok 9",
   "Politico (gnews)": "ok 0",
   "amNY": "ok 1",
-  "Documented": "ok 0",
+  "Documented": "ok 1",
   "Streetsblog NYC": "ok 2",
   "Chalkbeat New York": "ok 15",
   "Reinvent Albany": "ok 10",
@@ -37,7 +37,7 @@
   "Citizens Budget Commission": "ok 0",
   "Citizens Union": "ok 10",
   "Governor's Office": "ok 15",
-  "Attorney General": "ok 4 new of 25 listed",
+  "Attorney General": "ok 3 new of 25 listed",
   "Comptroller": "ok 2 new of 18 listed",
   "Assembly Speaker": "ok 0 new of 305 listed",
   "Senate Majority Leader": "ok 0 new of 3 listed",
@@ -53,10 +53,10 @@
   "Rochester First": "ok 19",
   "WXXI News": "ok 10",
   "FingerLakes1": "ok 28",
-  "Finger Lakes Daily News": "ok 10",
+  "Finger Lakes Daily News": "ok 9",
   "The Daily News (Batavia)": "ok 5",
   "Rochester Beacon": "ok 10",
-  "WBNG": "ok 17",
+  "WBNG": "ok 18",
   "WIVT Binghamton": "ok 47",
   "WICZ": "ok 12",
   "WENY": "ok 1",
@@ -79,9 +79,9 @@
   "Adirondack Explorer": "ok 9",
   "WTEN News10": "ok 37",
   "WNYT": "ok 23",
-  "Daily Gazette": "ok 1",
+  "Daily Gazette": "ok 2",
   "Troy Record": "ok 9",
-  "Post-Star": "ok 8",
+  "Post-Star": "ok 10",
   "WAMC": "ok 9",
   "Hudson Valley One": "ok 17",
   "Yonkers Times": "ok 45",
@@ -93,21 +93,21 @@
   "West Side Rag": "ok 13",
   "PIX11": "ok 10",
   "ABC7 New York": "ok 13",
-  "NBC New York": "ok 34",
+  "NBC New York": "ok 35",
   "Long Island Press": "ok 9",
   "LI Life & Politics": "ok 10",
   "Long Island Business News": "ok 10",
   "RiverheadLOCAL": "ok 10",
   "27east": "ok 18",
-  "Google News: local outlets 1": "ok 83",
-  "Google News: local outlets 2": "ok 66",
-  "Google News: local outlets 3": "ok 73",
+  "Google News: local outlets 1": "ok 82",
+  "Google News: local outlets 2": "ok 67",
+  "Google News: local outlets 3": "ok 74",
   "Google News: local outlets 4": "ok 13",
   "Google News: Hochul": "ok 53",
-  "Google News: Legislature": "ok 13",
+  "Google News: Legislature": "ok 15",
   "Google News: Courts & statewide officials": "ok 9",
   "Google News: State agencies": "ok 1",
-  "Google News: Lawmakers": "ok 10"
+  "Google News: Lawmakers": "ok 11"
  },
  "outlets": [
   "- Emerson Polling",
@@ -340,7 +340,6 @@
   "Finger Lakes Daily News",
   "Finger Lakes Times",
   "FingerLakes1",
-  "Fingerlakes1.com",
   "Fiscal Policy Institute",
   "Flack Broadcasting",
   "FlipItMoney",
@@ -364,7 +363,6 @@
   "GV Wire",
   "Gay City News",
   "GeekWire",
-  "Giants Wire",
   "Gizmodo",
   "Globe Opinion | Substack",
   "Go Long | Tyler Dunne",
@@ -528,7 +526,6 @@
   "NBC5 Plattsburgh",
   "NCPR: North Country Public Radio",
   "NDTV",
-  "NEWS10 ABC",
   "NH Journal",
   "NJ.com",
   "NPR",
@@ -698,7 +695,6 @@
   "SBC Americas",
   "SBU News",
   "SCCG Management",
-  "SILive.com",
   "SMH.com.au",
   "SSBCrack",
   "SUNY - The State University of New York",
@@ -747,7 +743,6 @@
   "Streetsblog NYC",
   "Streetsblog New York City",
   "Struggle-La Lucha",
-  "Sturgis Journal",
   "SuaraGarut.ID",
   "Substack",
   "Sun Community News",
@@ -937,6 +932,7 @@
   "WIRED",
   "WIVB",
   "WIVT Binghamton",
+  "WJAR",
   "WKBW",
   "WKMG",
   "WKRC",
@@ -1072,6 +1068,7 @@
   "lockportjournal.com",
   "lohud.com",
   "longisland.news12.com",
+  "mcgoo.com.au",
   "midmichigannow.com",
   "monseyscoop.com",
   "morning-times.com",
@@ -1195,13 +1192,13 @@
   "NY Assembly"
  ],
  "paywall": {
+  "free": 19086,
   "hard": 2323,
-  "free": 19081,
-  "unknown": 11761,
+  "unknown": 11781,
   "metered": 128,
   "null": 29
  },
- "extracted": 31076,
+ "extracted": 31085,
  "runner": "pi",
  "per_day": {
   "2026-11-24": {
@@ -1246,26 +1243,26 @@
   },
   "2026-12-04": {
    "stories": 1186,
-   "official": 12
+   "official": 11
   },
   "2026-12-05": {
-   "stories": 513,
+   "stories": 512,
    "official": 0
   },
   "2026-12-06": {
-   "stories": 387,
+   "stories": 393,
    "official": 2
   },
   "2026-12-07": {
-   "stories": 78,
+   "stories": 94,
    "official": 0
   }
  },
- "grouped_stories": 1001,
+ "grouped_stories": 1007,
  "gates": {
-  "politics: mayor": 77,
+  "politics: mayor": 78,
   "politics: democrat": 44,
-  "suny": 43,
+  "suny": 42,
   "politics: city council": 32,
   "politics: mamdani": 28,
   "letitia james": 24,
@@ -1303,13 +1300,13 @@
   "state ban": 5,
   "state sen.": 4,
   "politics: gop": 4,
+  "attorney general james": 4,
   "nyserda": 4,
   "politics: legislation": 4,
   "politics: council member": 4,
   "appellate division": 4,
   "board of elections": 4,
   "politics: primary": 4,
-  "attorney general james": 3,
   "politics: poll": 3,
   "politics: reelect": 3,
   "politics: dsa": 2,
@@ -1331,31 +1328,31 @@
   "politics: ordinance": 1,
   "adirondack park agency": 1
  },
- "unresolved_links": 56,
+ "unresolved_links": 72,
  "summaries": {
-  "total": 29623,
-  "og": 6761,
-  "none": 3699
+  "total": 29632,
+  "og": 6764,
+  "none": 3715
  },
  "llm": {
   "model": "claude-haiku-5-5",
-  "calls": 6443,
-  "items": 130850,
-  "cost_usd": 4.2728,
-  "last": "2026-12-07T10:30:49Z",
+  "calls": 6447,
+  "items": 130937,
+  "cost_usd": 4.2757,
+  "last": "2026-12-07T11:00:32Z",
   "week": {
-   "classified": 7117,
+   "classified": 7137,
    "unclassified": 0,
    "types": {
-    "other": 3101,
-    "local": 1188,
-    "blotter": 1126,
-    "national": 778,
-    "policy": 593,
-    "announcement": 252,
-    "campaign": 79
+    "other": 3102,
+    "local": 1195,
+    "blotter": 1129,
+    "national": 786,
+    "policy": 594,
+    "announcement": 253,
+    "campaign": 78
    },
-   "investigative": 42
+   "investigative": 40
   },
   "by_day": {
    "2026-11-24": {
@@ -1450,11 +1447,11 @@
     "cost_usd": 0.10064
    },
    "2026-12-07": {
-    "calls": 65,
-    "items": 1383,
-    "input_tokens": 309470,
-    "output_tokens": 43556,
-    "cost_usd": 0.042407
+    "calls": 69,
+    "items": 1470,
+    "input_tokens": 329100,
+    "output_tokens": 46960,
+    "cost_usd": 0.045282
    }
   }
  },
@@ -1471,21 +1468,21 @@
   "Long Island"
  ],
  "local": {
-  "local_outlet": 6165,
-  "local_story": 6007,
-  "with_region": 6770
+  "local_outlet": 6181,
+  "local_story": 6028,
+  "with_region": 6791
  },
  "region_counts": {
-  "Mid-Hudson": 533,
-  "Southern Tier": 532,
-  "Finger Lakes": 1027,
-  "New York City": 1179,
-  "Capital Region": 871,
-  "Mohawk Valley": 540,
-  "Western New York": 506,
-  "North Country": 680,
-  "Long Island": 286,
-  "Central New York": 471
+  "Finger Lakes": 1030,
+  "Mid-Hudson": 532,
+  "Southern Tier": 530,
+  "New York City": 1180,
+  "Capital Region": 875,
+  "Western New York": 507,
+  "Mohawk Valley": 539,
+  "North Country": 682,
+  "Long Island": 285,
+  "Central New York": 470
  },
- "zm_only": 125
+ "zm_only": 128
 }
