@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-13 06:35 UTC",
- "last_run_iso": "2026-12-13T06:30:07Z",
- "total": 35225,
+ "last_run": "2026-12-13 07:05 UTC",
+ "last_run_iso": "2026-12-13T07:00:07Z",
+ "total": 35207,
  "sources": {
   "New York Focus": "ok 50",
   "City & State": "ok 17",
@@ -75,7 +75,7 @@
   "WWNY": "ok 13",
   "Watertown Daily Times": "ok 12",
   "Press-Republican": "ok 34",
-  "NBC5 Plattsburgh": "ok 15",
+  "NBC5 Plattsburgh": "ok 14",
   "Adirondack Explorer": "ok 10",
   "WTEN News10": "ok 38",
   "WNYT": "ok 20",
@@ -99,15 +99,15 @@
   "Long Island Business News": "ok 10",
   "RiverheadLOCAL": "ok 10",
   "27east": "ok 38",
-  "Google News: local outlets 1": "ok 83",
+  "Google News: local outlets 1": "ok 84",
   "Google News: local outlets 2": "ok 75",
   "Google News: local outlets 3": "ok 74",
   "Google News: local outlets 4": "ok 19",
-  "Google News: Hochul": "ok 66",
-  "Google News: Legislature": "ok 33",
+  "Google News: Hochul": "ok 64",
+  "Google News: Legislature": "ERROR HTTPError: HTTP Error 503: ",
   "Google News: Courts & statewide officials": "ok 27",
-  "Google News: State agencies": "ok 3",
-  "Google News: Lawmakers": "ok 12"
+  "Google News: State agencies": "ERROR HTTPError: HTTP Error 429: ",
+  "Google News: Lawmakers": "ok 13"
  },
  "outlets": [
   "- Emerson Polling",
@@ -722,6 +722,7 @@
   "SBC Americas",
   "SBU News",
   "SCCG Management",
+  "SILive.com",
   "SMH.com.au",
   "SSBCrack",
   "SUNY - The State University of New York",
@@ -908,7 +909,6 @@
   "The Washington Post",
   "The Weekly Times",
   "The Western Journal",
-  "TheDailyNewsOnline.com",
   "TheGrio",
   "TheLCN.com",
   "TheStarTV.com",
@@ -972,6 +972,7 @@
   "WIRED",
   "WIVB",
   "WIVT Binghamton",
+  "WJAR",
   "WKBW",
   "WKMG",
   "WKRC",
@@ -1011,6 +1012,7 @@
   "WXHC.com",
   "WXXI News",
   "WYRK",
+  "WZTV",
   "Wall Street Journal",
   "Washington Examiner",
   "Washington Times",
@@ -1125,7 +1127,6 @@
   "news3lv.com",
   "newyorkupstate",
   "njtoday.news",
-  "nny360.com",
   "npr.org",
   "nwitimes.com",
   "nyc.gov",
@@ -1242,13 +1243,13 @@
   "NY Assembly"
  ],
  "paywall": {
-  "free": 20120,
-  "hard": 2447,
-  "unknown": 12473,
+  "free": 20122,
+  "hard": 2446,
+  "unknown": 12454,
   "metered": 156,
   "null": 29
  },
- "extracted": 32982,
+ "extracted": 32985,
  "runner": "pi",
  "per_day": {
   "2026-11-30": {
@@ -1296,22 +1297,22 @@
    "official": 6
   },
   "2026-12-11": {
-   "stories": 1100,
-   "official": 4
+   "stories": 1102,
+   "official": 3
   },
   "2026-12-12": {
-   "stories": 490,
+   "stories": 491,
    "official": 0
   },
   "2026-12-13": {
-   "stories": 12,
+   "stories": 14,
    "official": 0
   }
  },
- "grouped_stories": 1133,
+ "grouped_stories": 1136,
  "gates": {
   "politics: mayor": 92,
-  "suny": 64,
+  "suny": 63,
   "politics: democrat": 47,
   "politics: mamdani": 39,
   "politics: campaign": 26,
@@ -1336,8 +1337,8 @@
   "politics: lawmaker": 10,
   "state officials": 9,
   "Courts & statewide officials sweep": 8,
-  "department of health": 8,
   "state law": 8,
+  "department of health": 8,
   "state senator": 8,
   "politics: legislation": 8,
   "state police": 8,
@@ -1376,28 +1377,28 @@
   "appellate division": 1,
   "second amendment": 1
  },
- "unresolved_links": 61,
+ "unresolved_links": 44,
  "summaries": {
-  "total": 31405,
-  "og": 7331,
-  "none": 3820
+  "total": 31406,
+  "og": 7333,
+  "none": 3801
  },
  "llm": {
   "model": "claude-haiku-5-5",
-  "calls": 7498,
-  "items": 153824,
-  "cost_usd": 5.0251,
-  "last": "2026-12-13T06:30:07Z",
+  "calls": 7500,
+  "items": 153870,
+  "cost_usd": 5.0269,
+  "last": "2026-12-13T07:00:07Z",
   "week": {
-   "classified": 7227,
+   "classified": 7214,
    "unclassified": 0,
    "types": {
-    "other": 3074,
+    "other": 3057,
     "local": 1165,
-    "blotter": 1088,
-    "national": 810,
-    "policy": 704,
-    "announcement": 229,
+    "blotter": 1092,
+    "national": 815,
+    "policy": 703,
+    "announcement": 225,
     "campaign": 157
    },
    "investigative": 51
@@ -1495,11 +1496,11 @@
     "cost_usd": 0.108092
    },
    "2026-12-13": {
-    "calls": 40,
-    "items": 833,
-    "input_tokens": 192466,
-    "output_tokens": 28738,
-    "cost_usd": 0.027209
+    "calls": 42,
+    "items": 879,
+    "input_tokens": 201937,
+    "output_tokens": 30975,
+    "cost_usd": 0.029066
    }
   }
  },
@@ -1516,20 +1517,20 @@
   "Long Island"
  ],
  "local": {
-  "local_outlet": 6082,
-  "local_story": 5948,
-  "with_region": 6733
+  "local_outlet": 6099,
+  "local_story": 5938,
+  "with_region": 6720
  },
  "region_counts": {
-  "New York City": 1211,
-  "Mid-Hudson": 499,
+  "New York City": 1210,
+  "Mid-Hudson": 500,
   "Finger Lakes": 1062,
   "Southern Tier": 549,
-  "Capital Region": 818,
-  "Central New York": 503,
+  "Capital Region": 819,
   "Long Island": 272,
-  "North Country": 658,
-  "Western New York": 439,
+  "Central New York": 503,
+  "North Country": 661,
+  "Western New York": 438,
   "Mohawk Valley": 564
  },
  "zm_only": 141
