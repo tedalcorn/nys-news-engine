@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-19 10:06 UTC",
- "last_run_iso": "2026-12-19T10:00:22Z",
- "total": 36737,
+ "last_run": "2026-12-19 10:36 UTC",
+ "last_run_iso": "2026-12-19T10:30:27Z",
+ "total": 36694,
  "sources": {
   "New York Focus": "ok 50",
   "City & State": "ok 14",
@@ -10,7 +10,7 @@
   "Times Union": "ok 9",
   "NY State of Politics": "ok 10",
   "Newsday": "ok 10",
-  "Daily News": "ok 3",
+  "Daily News": "ok 4",
   "Times Union (gnews)": "ok 1",
   "Newsday (gnews)": "ok 3",
   "Daily News (gnews)": "ok 6",
@@ -25,7 +25,7 @@
   "Wall Street Journal": "ok 2",
   "Buffalo News": "ok 5",
   "Buffalo News (gnews)": "ok 2",
-  "Syracuse.com": "ok 6",
+  "Syracuse.com": "ok 4",
   "Politico (gnews)": "ok 1",
   "amNY": "ok 4",
   "Documented": "ok 2",
@@ -66,7 +66,7 @@
   "WSYR": "ok 23",
   "Oswego County News Now": "ok 13",
   "Central Current": "ok 10",
-  "The Citizen (Auburn)": "ok 3",
+  "The Citizen (Auburn)": "ok 6",
   "Cortland Standard": "ok 5",
   "WKTV": "ok 29",
   "Rome Sentinel": "ok 33",
@@ -81,7 +81,7 @@
   "WNYT": "ok 24",
   "Daily Gazette": "ok 0",
   "Troy Record": "ok 1",
-  "Post-Star": "ok 4",
+  "Post-Star": "ok 7",
   "WAMC": "ok 8",
   "Hudson Valley One": "ok 19",
   "Yonkers Times": "ok 46",
@@ -100,11 +100,11 @@
   "RiverheadLOCAL": "ok 10",
   "27east": "ok 39",
   "Google News: local outlets 1": "ok 84",
-  "Google News: local outlets 2": "ok 73",
-  "Google News: local outlets 3": "ok 73",
+  "Google News: local outlets 2": "ok 68",
+  "Google News: local outlets 3": "ok 74",
   "Google News: local outlets 4": "ok 31",
   "Google News: Hochul": "ok 89",
-  "Google News: Legislature": "ok 26",
+  "Google News: Legislature": "ok 25",
   "Google News: Courts & statewide officials": "ok 24",
   "Google News: State agencies": "ok 3",
   "Google News: Lawmakers": "ok 13"
@@ -369,11 +369,11 @@
   "Facebook",
   "Fashion Times UK",
   "Fidelity Investments",
+  "Fighting Irish Wire",
   "Financial News London",
   "Finger Lakes Daily News",
   "Finger Lakes Times",
   "FingerLakes1",
-  "Fingerlakes1.com",
   "Fiscal Policy Institute",
   "Flack Broadcasting",
   "FlipItMoney",
@@ -588,6 +588,7 @@
   "NBC5 Plattsburgh",
   "NCPR: North Country Public Radio",
   "NDTV",
+  "NEWS10 ABC",
   "NH Journal",
   "NJ.com",
   "NPR",
@@ -768,7 +769,6 @@
   "SBC Americas",
   "SBU News",
   "SCCG Management",
-  "SILive.com",
   "SMH.com.au",
   "SSBCrack",
   "SUNY - The State University of New York",
@@ -1016,7 +1016,6 @@
   "WBOC TV",
   "WCAX",
   "WCVB",
-  "WCYB",
   "WE News English",
   "WENY",
   "WETM",
@@ -1025,7 +1024,6 @@
   "WGY",
   "WHBL News",
   "WHEC",
-  "WHEC.com",
   "WHIO TV",
   "WHTC",
   "WIBX",
@@ -1035,7 +1033,6 @@
   "WIVB",
   "WIVT Binghamton",
   "WJAR",
-  "WJLA",
   "WKBW",
   "WKMG",
   "WKTV",
@@ -1194,6 +1191,7 @@
   "news3lv.com",
   "newyorkupstate",
   "njtoday.news",
+  "nny360.com",
   "npr.org",
   "nwitimes.com",
   "nyc.gov",
@@ -1216,6 +1214,7 @@
   "the pace chronicle",
   "the wellsville sun",
   "thecentersquare.com",
+  "thedailystar.com",
   "theflaremagazine.co.uk",
   "thehill.com",
   "therealdeal.com",
@@ -1317,13 +1316,13 @@
   "NY Assembly"
  ],
  "paywall": {
-  "hard": 2523,
-  "free": 20866,
+  "hard": 2524,
+  "free": 20861,
   "metered": 176,
-  "unknown": 13143,
+  "unknown": 13104,
   "null": 29
  },
- "extracted": 34485,
+ "extracted": 34471,
  "runner": "pi",
  "per_day": {
   "2026-12-06": {
@@ -1371,19 +1370,19 @@
    "official": 18
   },
   "2026-12-17": {
-   "stories": 1299,
-   "official": 22
+   "stories": 1298,
+   "official": 21
   },
   "2026-12-18": {
-   "stories": 1048,
-   "official": 13
+   "stories": 1049,
+   "official": 14
   },
   "2026-12-19": {
-   "stories": 56,
+   "stories": 79,
    "official": 0
   }
  },
- "grouped_stories": 1282,
+ "grouped_stories": 1276,
  "gates": {
   "politics: mayor": 72,
   "politics: mamdani": 48,
@@ -1395,9 +1394,9 @@
   "politics: lawsuit": 25,
   "medicaid": 19,
   "politics: politic": 18,
-  "Lawmakers sweep": 17,
   "politics: congress": 17,
   "politics: democrat": 16,
+  "Lawmakers sweep": 16,
   "state law": 15,
   "state comptroller": 14,
   "politics: lawmaker": 14,
@@ -1452,28 +1451,28 @@
   "politics: blue wave": 1,
   "politics: legislation": 1
  },
- "unresolved_links": 75,
+ "unresolved_links": 46,
  "summaries": {
-  "total": 32811,
-  "og": 7737,
-  "none": 3926
+  "total": 32797,
+  "og": 7738,
+  "none": 3897
  },
  "llm": {
   "model": "claude-haiku-5-5",
-  "calls": 8604,
-  "items": 177656,
-  "cost_usd": 5.8215,
-  "last": "2026-12-19T10:00:22Z",
+  "calls": 8607,
+  "items": 177715,
+  "cost_usd": 5.8233,
+  "last": "2026-12-19T10:30:27Z",
   "week": {
-   "classified": 7165,
+   "classified": 7148,
    "unclassified": 0,
    "types": {
-    "other": 2940,
-    "local": 1162,
-    "blotter": 1092,
-    "national": 806,
-    "policy": 760,
-    "announcement": 352,
+    "other": 2943,
+    "local": 1160,
+    "blotter": 1086,
+    "national": 797,
+    "policy": 766,
+    "announcement": 343,
     "campaign": 53
    },
    "investigative": 43
@@ -1571,11 +1570,11 @@
     "cost_usd": 0.145146
    },
    "2026-12-19": {
-    "calls": 66,
-    "items": 1389,
-    "input_tokens": 322510,
-    "output_tokens": 63232,
-    "cost_usd": 0.053256
+    "calls": 69,
+    "items": 1448,
+    "input_tokens": 337065,
+    "output_tokens": 64863,
+    "cost_usd": 0.055028
    }
   }
  },
@@ -1592,21 +1591,21 @@
   "Long Island"
  ],
  "local": {
-  "local_outlet": 6073,
-  "local_story": 5908,
-  "with_region": 6719
+  "local_outlet": 6046,
+  "local_story": 5892,
+  "with_region": 6701
  },
  "region_counts": {
   "New York City": 1273,
-  "Mid-Hudson": 428,
-  "Western New York": 420,
-  "Long Island": 278,
-  "Central New York": 522,
-  "Finger Lakes": 1037,
-  "Southern Tier": 487,
-  "North Country": 693,
-  "Capital Region": 846,
-  "Mohawk Valley": 565
+  "Mid-Hudson": 438,
+  "Western New York": 417,
+  "Long Island": 277,
+  "Central New York": 524,
+  "Finger Lakes": 1042,
+  "Southern Tier": 486,
+  "Capital Region": 845,
+  "North Country": 692,
+  "Mohawk Valley": 564
  },
  "zm_only": 139
 }
