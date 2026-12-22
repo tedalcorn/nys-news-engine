@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-22 06:36 UTC",
- "last_run_iso": "2026-12-22T06:30:27Z",
- "total": 36388,
+ "last_run": "2026-12-22 07:06 UTC",
+ "last_run_iso": "2026-12-22T07:00:27Z",
+ "total": 36357,
  "sources": {
   "New York Focus": "ok 50",
   "City & State": "ok 15",
@@ -13,19 +13,19 @@
   "Daily News": "ok 4",
   "Times Union (gnews)": "ok 0",
   "Newsday (gnews)": "ok 3",
-  "Daily News (gnews)": "ERROR HTTPError: HTTP Error 503: ",
+  "Daily News (gnews)": "ok 3",
   "Politico": "ok 0",
   "Gotham Gazette": "ok 0",
   "Gothamist": "ok 7",
   "New York Times": "ok 6",
   "New York Times (nyt)": "ok 18",
   "NY Post Politics": "ok 2",
-  "NY Post Metro": "ok 2",
+  "NY Post Metro": "ok 3",
   "The City": "ok 3",
   "Wall Street Journal": "ok 2",
   "Buffalo News": "ok 3",
   "Buffalo News (gnews)": "ok 3",
-  "Syracuse.com": "ok 14",
+  "Syracuse.com": "ok 16",
   "Politico (gnews)": "ok 0",
   "amNY": "ok 4",
   "Documented": "ok 1",
@@ -38,7 +38,7 @@
   "Citizens Union": "ok 10",
   "Governor's Office": "ok 17",
   "Attorney General": "ok 0 new of 25 listed",
-  "Comptroller": "ok 3 new of 18 listed",
+  "Comptroller": "ok 2 new of 18 listed",
   "Assembly Speaker": "ok 0 new of 309 listed",
   "Senate Majority Leader": "ok 0 new of 3 listed",
   "NY Senate": "ok 9",
@@ -54,7 +54,7 @@
   "WXXI News": "ok 9",
   "FingerLakes1": "ok 27",
   "Finger Lakes Daily News": "ok 10",
-  "The Daily News (Batavia)": "ok 11",
+  "The Daily News (Batavia)": "ok 13",
   "Rochester Beacon": "ok 10",
   "WBNG": "ok 18",
   "WIVT Binghamton": "ok 46",
@@ -99,11 +99,11 @@
   "Long Island Business News": "ok 10",
   "RiverheadLOCAL": "ok 10",
   "27east": "ok 30",
-  "Google News: local outlets 1": "ok 80",
+  "Google News: local outlets 1": "ok 81",
   "Google News: local outlets 2": "ok 69",
   "Google News: local outlets 3": "ok 72",
   "Google News: local outlets 4": "ok 26",
-  "Google News: Hochul": "ok 92",
+  "Google News: Hochul": "ok 93",
   "Google News: Legislature": "ok 16",
   "Google News: Courts & statewide officials": "ok 13",
   "Google News: State agencies": "ok 5",
@@ -176,7 +176,6 @@
   "Atlanta Black Star",
   "Attack of the Fanboy",
   "Attorney General",
-  "Auburn Citizen",
   "Audacy",
   "Aurora News",
   "Avi-Go",
@@ -996,6 +995,7 @@
   "The Washington Post",
   "The Weekly Times",
   "The Western Journal",
+  "TheDailyNewsOnline.com",
   "TheGrio",
   "TheLCN.com",
   "TheStarTV.com",
@@ -1066,7 +1066,6 @@
   "WIRED",
   "WIVB",
   "WIVT Binghamton",
-  "WJAR",
   "WKBW",
   "WKMG",
   "WKRC",
@@ -1082,7 +1081,6 @@
   "WOWT",
   "WPDE",
   "WPEC",
-  "WPTZ",
   "WQOW",
   "WRFA-LP 107.9 FM",
   "WRGB",
@@ -1233,7 +1231,6 @@
   "news3lv.com",
   "newyorkupstate",
   "njtoday.news",
-  "nny360.com",
   "npr.org",
   "nwitimes.com",
   "nyc.gov",
@@ -1360,13 +1357,13 @@
   "NY Assembly"
  ],
  "paywall": {
-  "hard": 2508,
-  "free": 20523,
-  "unknown": 13143,
+  "free": 20525,
+  "hard": 2509,
+  "unknown": 13109,
   "metered": 185,
   "null": 29
  },
- "extracted": 34142,
+ "extracted": 34147,
  "runner": "pi",
  "per_day": {
   "2026-12-09": {
@@ -1422,31 +1419,31 @@
    "official": 17
   },
   "2026-12-22": {
-   "stories": 36,
+   "stories": 42,
    "official": 0
   }
  },
- "grouped_stories": 1328,
+ "grouped_stories": 1324,
  "gates": {
   "politics: mayor": 71,
   "politics: law": 52,
-  "letitia james": 44,
+  "letitia james": 45,
   "politics: mamdani": 40,
   "suny": 37,
   "state police": 36,
   "politics: city council": 26,
   "politics: politic": 23,
   "Lawmakers sweep": 20,
-  "politics: lawsuit": 19,
   "medicaid": 19,
+  "politics: lawsuit": 18,
   "politics: congress": 18,
   "politics: democrat": 16,
   "state comptroller": 15,
   "politics: judge": 15,
   "politics: lawmaker": 14,
+  "dinapoli": 13,
   "politics: elected": 13,
   "state law": 12,
-  "dinapoli": 12,
   "politics: county executive": 10,
   "politics: campaign": 10,
   "department of health": 10,
@@ -1467,8 +1464,8 @@
   "politics: rep.": 4,
   "politics: council member": 4,
   "politics: ruling": 4,
-  "politics: dsa": 3,
   "state attorney general": 3,
+  "politics: dsa": 3,
   "public service commission": 3,
   "state funding": 3,
   "politics: primary": 3,
@@ -1493,31 +1490,31 @@
   "politics: turnout": 1,
   "politics: blue wave": 1
  },
- "unresolved_links": 76,
+ "unresolved_links": 44,
  "summaries": {
-  "total": 32479,
-  "og": 7870,
-  "none": 3909
+  "total": 32485,
+  "og": 7872,
+  "none": 3872
  },
  "llm": {
   "model": "claude-haiku-5-5",
-  "calls": 9058,
-  "items": 187150,
-  "cost_usd": 6.1502,
-  "last": "2026-12-22T06:30:27Z",
+  "calls": 9061,
+  "items": 187203,
+  "cost_usd": 6.1525,
+  "last": "2026-12-22T07:00:27Z",
   "week": {
-   "classified": 7289,
+   "classified": 7259,
    "unclassified": 0,
    "types": {
-    "other": 2951,
-    "local": 1169,
-    "blotter": 1052,
-    "policy": 906,
-    "national": 767,
+    "other": 2927,
+    "local": 1167,
+    "blotter": 1051,
+    "policy": 905,
+    "national": 765,
     "announcement": 350,
     "campaign": 94
    },
-   "investigative": 47
+   "investigative": 46
   },
   "by_day": {
    "2026-12-09": {
@@ -1612,11 +1609,11 @@
     "cost_usd": 0.128777
    },
    "2026-12-22": {
-    "calls": 50,
-    "items": 1072,
-    "input_tokens": 247523,
-    "output_tokens": 43346,
-    "cost_usd": 0.037489
+    "calls": 53,
+    "items": 1125,
+    "input_tokens": 261299,
+    "output_tokens": 46143,
+    "cost_usd": 0.039767
    }
   }
  },
@@ -1633,20 +1630,20 @@
   "Long Island"
  ],
  "local": {
-  "local_outlet": 6051,
-  "local_story": 5874,
-  "with_region": 6719
+  "local_outlet": 6043,
+  "local_story": 5847,
+  "with_region": 6691
  },
  "region_counts": {
-  "New York City": 1240,
-  "Mid-Hudson": 428,
-  "Southern Tier": 472,
-  "Capital Region": 815,
-  "Central New York": 521,
-  "Long Island": 279,
-  "Finger Lakes": 1093,
+  "New York City": 1241,
+  "Mid-Hudson": 431,
+  "Southern Tier": 473,
+  "Central New York": 522,
+  "Capital Region": 811,
+  "Long Island": 280,
+  "Finger Lakes": 1091,
   "Western New York": 420,
-  "North Country": 701,
+  "North Country": 703,
   "Mohawk Valley": 585
  },
  "zm_only": 129
