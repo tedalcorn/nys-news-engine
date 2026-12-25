@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-25 03:36 UTC",
- "last_run_iso": "2026-12-25T03:30:17Z",
- "total": 37012,
+ "last_run": "2026-12-25 04:06 UTC",
+ "last_run_iso": "2026-12-25T04:00:17Z",
+ "total": 36947,
  "sources": {
   "New York Focus": "ok 50",
   "City & State": "ok 15",
@@ -12,7 +12,7 @@
   "Newsday": "ok 8",
   "Daily News": "ok 4",
   "Times Union (gnews)": "ok 2",
-  "Newsday (gnews)": "ok 4",
+  "Newsday (gnews)": "ERROR HTTPError: HTTP Error 429: ",
   "Daily News (gnews)": "ERROR HTTPError: HTTP Error 503: ",
   "Politico": "ok 3",
   "Gotham Gazette": "ok 0",
@@ -22,7 +22,7 @@
   "NY Post Politics": "ok 0",
   "NY Post Metro": "ok 2",
   "The City": "ok 2",
-  "Wall Street Journal": "ok 2",
+  "Wall Street Journal": "ERROR HTTPError: HTTP Error 503: ",
   "Buffalo News": "ok 2",
   "Buffalo News (gnews)": "ok 2",
   "Syracuse.com": "ok 21",
@@ -73,7 +73,7 @@
   "The Daily Star (Oneonta)": "ok 5",
   "WIBX": "ok 35",
   "WWNY": "ok 15",
-  "Watertown Daily Times": "ok 27",
+  "Watertown Daily Times": "ok 29",
   "Press-Republican": "ok 34",
   "NBC5 Plattsburgh": "ok 13",
   "Adirondack Explorer": "ok 9",
@@ -100,12 +100,12 @@
   "RiverheadLOCAL": "ok 9",
   "27east": "ok 47",
   "Google News: local outlets 1": "ok 91",
-  "Google News: local outlets 2": "ok 74",
+  "Google News: local outlets 2": "ok 75",
   "Google News: local outlets 3": "ok 73",
   "Google News: local outlets 4": "ok 24",
   "Google News: Hochul": "ok 91",
-  "Google News: Legislature": "ok 21",
-  "Google News: Courts & statewide officials": "ok 18",
+  "Google News: Legislature": "ok 20",
+  "Google News: Courts & statewide officials": "ok 17",
   "Google News: State agencies": "ok 6",
   "Google News: Lawmakers": "ok 24"
  },
@@ -789,7 +789,6 @@
   "Rochester Beacon",
   "Rochester Business Journal",
   "Rochester First",
-  "RochesterFirst",
   "Rockland County Business Journal",
   "Rockland Daily",
   "Rockland News",
@@ -1018,7 +1017,6 @@
   "The Washington Post",
   "The Weekly Times",
   "The Western Journal",
-  "TheDailyNewsOnline.com",
   "TheGrio",
   "TheLCN.com",
   "TheStarTV.com",
@@ -1075,7 +1073,6 @@
   "WBUR",
   "WCAX",
   "WCBD News 2",
-  "WCTI",
   "WCVB",
   "WE News English",
   "WENY",
@@ -1093,10 +1090,8 @@
   "WIRED",
   "WIVB",
   "WIVT Binghamton",
-  "WJAR",
   "WKBW",
   "WKMG",
-  "WKRC",
   "WKTV",
   "WKZO",
   "WLIW",
@@ -1106,7 +1101,6 @@
   "WNYC",
   "WNYT",
   "WNYT.com",
-  "WOAI",
   "WORLD News Group",
   "WOWT",
   "WPDE",
@@ -1388,13 +1382,13 @@
   "NY Assembly"
  ],
  "paywall": {
-  "hard": 2618,
-  "free": 20986,
-  "unknown": 13195,
+  "hard": 2617,
+  "free": 20984,
+  "unknown": 13133,
   "metered": 184,
   "null": 29
  },
- "extracted": 34748,
+ "extracted": 34743,
  "runner": "pi",
  "per_day": {
   "2026-12-11": {
@@ -1442,15 +1436,15 @@
    "official": 20
   },
   "2026-12-22": {
-   "stories": 1234,
+   "stories": 1235,
    "official": 19
   },
   "2026-12-23": {
    "stories": 1039,
-   "official": 12
+   "official": 13
   },
   "2026-12-24": {
-   "stories": 755,
+   "stories": 760,
    "official": 2
   }
  },
@@ -1459,17 +1453,17 @@
   "politics: mayor": 44,
   "politics: law": 35,
   "state police": 35,
-  "suny": 25,
   "politics: politic": 24,
+  "suny": 24,
   "Lawmakers sweep": 23,
   "politics: mamdani": 23,
   "letitia james": 22,
-  "state comptroller": 21,
-  "politics: congress": 20,
+  "state comptroller": 20,
+  "politics: congress": 19,
   "politics: democrat": 17,
   "politics: county executive": 14,
-  "dinapoli": 13,
   "medicaid": 13,
+  "dinapoli": 13,
   "politics: city council": 13,
   "politics: judge": 12,
   "politics: lawsuit": 12,
@@ -1492,8 +1486,8 @@
   "politics: dsa": 5,
   "politics: council member": 5,
   "state officials": 5,
-  "politics: voters": 5,
   "state senator": 4,
+  "politics: voters": 4,
   "politics: ruling": 4,
   "state sen.": 4,
   "public service commission": 3,
@@ -1507,8 +1501,8 @@
   "politics: federal judge": 2,
   "state agencies": 1,
   "new york attorney general": 1,
-  "state prison": 1,
   "state aid": 1,
+  "state prison": 1,
   "politics: conservative party": 1,
   "state health department": 1,
   "nyserda": 1,
@@ -1522,28 +1516,28 @@
   "politics: turnout": 1,
   "second amendment": 1
  },
- "unresolved_links": 96,
+ "unresolved_links": 36,
  "summaries": {
-  "total": 33053,
-  "og": 8207,
-  "none": 3959
+  "total": 33048,
+  "og": 8209,
+  "none": 3899
  },
  "llm": {
   "model": "claude-haiku-5-5",
-  "calls": 9611,
-  "items": 199219,
-  "cost_usd": 6.5542,
-  "last": "2026-12-25T03:30:17Z",
+  "calls": 9613,
+  "items": 199265,
+  "cost_usd": 6.5557,
+  "last": "2026-12-25T04:00:17Z",
   "week": {
-   "classified": 6481,
+   "classified": 6420,
    "unclassified": 0,
    "types": {
-    "other": 2741,
-    "blotter": 979,
-    "policy": 915,
-    "local": 882,
-    "national": 556,
-    "announcement": 318,
+    "other": 2708,
+    "blotter": 973,
+    "policy": 919,
+    "local": 878,
+    "national": 548,
+    "announcement": 304,
     "campaign": 90
    },
    "investigative": 47
@@ -1641,11 +1635,11 @@
     "cost_usd": 0.161649
    },
    "2026-12-25": {
-    "calls": 28,
-    "items": 608,
-    "input_tokens": 139350,
-    "output_tokens": 18999,
-    "cost_usd": 0.01865
+    "calls": 30,
+    "items": 654,
+    "input_tokens": 149916,
+    "output_tokens": 20288,
+    "cost_usd": 0.020142
    }
   }
  },
@@ -1662,21 +1656,21 @@
   "Long Island"
  ],
  "local": {
-  "local_outlet": 5408,
-  "local_story": 5107,
-  "with_region": 5961
+  "local_outlet": 5375,
+  "local_story": 5051,
+  "with_region": 5903
  },
  "region_counts": {
-  "New York City": 1085,
+  "New York City": 1082,
   "Capital Region": 722,
-  "Mid-Hudson": 412,
-  "Finger Lakes": 933,
-  "Southern Tier": 409,
-  "Long Island": 260,
-  "Central New York": 453,
-  "Western New York": 402,
+  "Mid-Hudson": 413,
+  "Finger Lakes": 932,
+  "Southern Tier": 408,
+  "Long Island": 261,
+  "Central New York": 451,
+  "Western New York": 401,
   "Mohawk Valley": 502,
-  "North Country": 604
+  "North Country": 607
  },
  "zm_only": 88
 }
