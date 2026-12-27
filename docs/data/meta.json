@@ -1,14 +1,14 @@
 {
- "last_run": "2026-12-27 03:36 UTC",
- "last_run_iso": "2026-12-27T03:30:22Z",
- "total": 36474,
+ "last_run": "2026-12-27 04:06 UTC",
+ "last_run_iso": "2026-12-27T04:00:27Z",
+ "total": 36477,
  "sources": {
   "New York Focus": "ok 50",
   "City & State": "ok 15",
   "City & State (gnews)": "ok 0",
   "Politico NY Playbook": "ok 21",
   "Times Union": "ok 3",
-  "NY State of Politics": "ok 2",
+  "NY State of Politics": "ok 3",
   "Newsday": "ok 1",
   "Daily News": "ok 0",
   "Times Union (gnews)": "ok 2",
@@ -58,7 +58,7 @@
   "Rochester Beacon": "ok 10",
   "WBNG": "ok 16",
   "WIVT Binghamton": "ok 47",
-  "WICZ": "ok 6",
+  "WICZ": "ok 7",
   "WENY": "ok 0",
   "WETM": "ok 2",
   "Ithaca Voice": "ok 10",
@@ -79,7 +79,7 @@
   "Adirondack Explorer": "ok 10",
   "WTEN News10": "ok 36",
   "WNYT": "ok 23",
-  "Daily Gazette": "ok 4",
+  "Daily Gazette": "ok 1",
   "Troy Record": "ok 7",
   "Post-Star": "ok 19",
   "WAMC": "ok 8",
@@ -91,7 +91,7 @@
   "BK Reader": "ok 17",
   "Bronx Times": "ok 9",
   "West Side Rag": "ok 14",
-  "PIX11": "ok 6",
+  "PIX11": "ok 7",
   "ABC7 New York": "ok 17",
   "NBC New York": "ok 24",
   "Long Island Press": "ok 8",
@@ -99,11 +99,11 @@
   "Long Island Business News": "ok 9",
   "RiverheadLOCAL": "ok 9",
   "27east": "ok 47",
-  "Google News: local outlets 1": "ok 80",
+  "Google News: local outlets 1": "ok 79",
   "Google News: local outlets 2": "ok 72",
   "Google News: local outlets 3": "ok 75",
   "Google News: local outlets 4": "ok 20",
-  "Google News: Hochul": "ok 67",
+  "Google News: Hochul": "ok 66",
   "Google News: Legislature": "ok 9",
   "Google News: Courts & statewide officials": "ok 9",
   "Google News: State agencies": "ok 5",
@@ -419,6 +419,7 @@
   "Gay City News",
   "GeekWire",
   "Geo News",
+  "Giants Wire",
   "Gizmodo",
   "Globe Opinion | Substack",
   "Go Long | Tyler Dunne",
@@ -1027,6 +1028,7 @@
   "The Washington Post",
   "The Weekly Times",
   "The Western Journal",
+  "TheDailyNewsOnline.com",
   "TheGrio",
   "TheLCN.com",
   "TheStarTV.com",
@@ -1395,13 +1397,13 @@
   "NY Assembly"
  ],
  "paywall": {
-  "free": 20661,
+  "free": 20655,
   "hard": 2594,
-  "unknown": 13003,
+  "unknown": 13012,
   "metered": 187,
   "null": 29
  },
- "extracted": 34256,
+ "extracted": 34251,
  "runner": "pi",
  "per_day": {
   "2026-12-13": {
@@ -1457,11 +1459,11 @@
    "official": 0
   },
   "2026-12-26": {
-   "stories": 410,
+   "stories": 411,
    "official": 1
   }
  },
- "grouped_stories": 1411,
+ "grouped_stories": 1413,
  "gates": {
   "politics: mayor": 38,
   "politics: law": 31,
@@ -1500,8 +1502,8 @@
   "politics: state's": 4,
   "politics: ruling": 4,
   "thruway": 4,
-  "state officials": 3,
   "politics: council member": 3,
+  "state officials": 3,
   "politics: lawmaker": 3,
   "politics: voters": 3,
   "public service commission": 2,
@@ -1527,27 +1529,27 @@
   "politics: turnout": 1,
   "second amendment": 1
  },
- "unresolved_links": 52,
+ "unresolved_links": 60,
  "summaries": {
-  "total": 32555,
+  "total": 32548,
   "og": 8254,
-  "none": 3919
+  "none": 3929
  },
  "llm": {
   "model": "claude-haiku-5-5",
-  "calls": 9942,
-  "items": 206199,
-  "cost_usd": 6.7764,
-  "last": "2026-12-27T03:30:22Z",
+  "calls": 9945,
+  "items": 206260,
+  "cost_usd": 6.7781,
+  "last": "2026-12-27T04:00:27Z",
   "week": {
-   "classified": 5757,
+   "classified": 5766,
    "unclassified": 0,
    "types": {
-    "other": 2497,
-    "blotter": 871,
-    "policy": 825,
-    "local": 742,
-    "national": 460,
+    "other": 2503,
+    "blotter": 873,
+    "policy": 824,
+    "local": 743,
+    "national": 461,
     "announcement": 276,
     "campaign": 86
    },
@@ -1646,11 +1648,11 @@
     "cost_usd": 0.105939
    },
    "2026-12-27": {
-    "calls": 25,
-    "items": 504,
-    "input_tokens": 119489,
-    "output_tokens": 15264,
-    "cost_usd": 0.015298
+    "calls": 28,
+    "items": 565,
+    "input_tokens": 133552,
+    "output_tokens": 16806,
+    "cost_usd": 0.016977
    }
   }
  },
@@ -1667,20 +1669,20 @@
   "Long Island"
  ],
  "local": {
-  "local_outlet": 4830,
-  "local_story": 4548,
-  "with_region": 5273
+  "local_outlet": 4829,
+  "local_story": 4557,
+  "with_region": 5282
  },
  "region_counts": {
-  "New York City": 935,
+  "New York City": 936,
   "Capital Region": 645,
   "Mid-Hudson": 433,
-  "North Country": 558,
-  "Finger Lakes": 799,
+  "North Country": 557,
+  "Finger Lakes": 798,
   "Long Island": 225,
   "Central New York": 404,
-  "Western New York": 348,
-  "Southern Tier": 343,
+  "Western New York": 349,
+  "Southern Tier": 344,
   "Mohawk Valley": 435
  },
  "zm_only": 66
