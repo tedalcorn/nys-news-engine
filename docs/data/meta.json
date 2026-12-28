@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-28 08:35 UTC",
- "last_run_iso": "2026-12-28T08:30:24Z",
- "total": 36181,
+ "last_run": "2026-12-28 09:05 UTC",
+ "last_run_iso": "2026-12-28T09:00:22Z",
+ "total": 36095,
  "sources": {
   "New York Focus": "ok 50",
   "City & State": "ok 15",
@@ -99,13 +99,13 @@
   "Long Island Business News": "ok 9",
   "RiverheadLOCAL": "ok 10",
   "27east": "ok 47",
-  "Google News: local outlets 1": "ok 81",
+  "Google News: local outlets 1": "ok 80",
   "Google News: local outlets 2": "ok 78",
-  "Google News: local outlets 3": "ok 63",
+  "Google News: local outlets 3": "ERROR HTTPError: HTTP Error 503: ",
   "Google News: local outlets 4": "ok 21",
   "Google News: Hochul": "ok 52",
-  "Google News: Legislature": "ok 6",
-  "Google News: Courts & statewide officials": "ok 11",
+  "Google News: Legislature": "ok 5",
+  "Google News: Courts & statewide officials": "ok 10",
   "Google News: State agencies": "ok 3",
   "Google News: Lawmakers": "ok 13"
  },
@@ -1105,19 +1105,17 @@
   "WIRED",
   "WIVB",
   "WIVT Binghamton",
-  "WJAR",
   "WKBW",
   "WKMG",
-  "WKRC",
   "WKTV",
   "WKZO",
   "WLIW",
-  "WLOS",
   "WLUK",
   "WNBF",
   "WNY Labor Today",
   "WNYC",
   "WNYT",
+  "WNYT.com",
   "WORLD News Group",
   "WOWT",
   "WPDE",
@@ -1274,6 +1272,7 @@
   "news.google.com",
   "news3lv.com",
   "newyorkupstate",
+  "niagara-gazette.com",
   "njtoday.news",
   "npr.org",
   "nwitimes.com",
@@ -1403,12 +1402,12 @@
  ],
  "paywall": {
   "hard": 2590,
-  "free": 20427,
-  "unknown": 12946,
+  "free": 20424,
+  "unknown": 12863,
   "metered": 189,
   "null": 29
  },
- "extracted": 33934,
+ "extracted": 33929,
  "runner": "pi",
  "per_day": {
   "2026-12-15": {
@@ -1456,28 +1455,28 @@
    "official": 0
   },
   "2026-12-26": {
-   "stories": 450,
+   "stories": 449,
    "official": 1
   },
   "2026-12-27": {
-   "stories": 363,
+   "stories": 362,
    "official": 0
   },
   "2026-12-28": {
-   "stories": 72,
+   "stories": 75,
    "official": 0
   }
  },
- "grouped_stories": 1422,
+ "grouped_stories": 1425,
  "gates": {
-  "politics: mayor": 36,
+  "politics: mayor": 35,
   "politics: law": 31,
   "suny": 24,
   "letitia james": 23,
   "Lawmakers sweep": 22,
   "state police": 22,
-  "politics: mamdani": 20,
   "politics: politic": 20,
+  "politics: mamdani": 19,
   "state comptroller": 16,
   "politics: congress": 14,
   "politics: democrat": 13,
@@ -1487,8 +1486,8 @@
   "court of appeals": 10,
   "politics: statewide": 10,
   "state grant": 10,
-  "state senator": 9,
   "medicaid": 9,
+  "state senator": 9,
   "new york law": 9,
   "dinapoli": 9,
   "department of environmental conservation": 9,
@@ -1533,31 +1532,31 @@
   "politics: siena": 1,
   "second amendment": 1
  },
- "unresolved_links": 89,
+ "unresolved_links": 10,
  "summaries": {
-  "total": 32220,
-  "og": 8246,
-  "none": 3961
+  "total": 32212,
+  "og": 8245,
+  "none": 3883
  },
  "llm": {
   "model": "claude-haiku-5-5",
-  "calls": 10108,
-  "items": 209536,
-  "cost_usd": 6.8886,
-  "last": "2026-12-28T08:30:24Z",
+  "calls": 10109,
+  "items": 209549,
+  "cost_usd": 6.8897,
+  "last": "2026-12-28T09:00:22Z",
   "week": {
-   "classified": 5781,
+   "classified": 5699,
    "unclassified": 0,
    "types": {
-    "other": 2530,
+    "other": 2464,
     "blotter": 888,
-    "policy": 797,
-    "local": 728,
-    "national": 469,
-    "announcement": 283,
+    "policy": 802,
+    "local": 721,
+    "national": 464,
+    "announcement": 274,
     "campaign": 86
    },
-   "investigative": 41
+   "investigative": 40
   },
   "by_day": {
    "2026-12-15": {
@@ -1652,11 +1651,11 @@
     "cost_usd": 0.093571
    },
    "2026-12-28": {
-    "calls": 50,
-    "items": 1014,
-    "input_tokens": 239104,
-    "output_tokens": 35713,
-    "cost_usd": 0.033941
+    "calls": 51,
+    "items": 1027,
+    "input_tokens": 243347,
+    "output_tokens": 36803,
+    "cost_usd": 0.034991
    }
   }
  },
@@ -1673,21 +1672,21 @@
   "Long Island"
  ],
  "local": {
-  "local_outlet": 4839,
-  "local_story": 4588,
-  "with_region": 5316
+  "local_outlet": 4809,
+  "local_story": 4506,
+  "with_region": 5232
  },
  "region_counts": {
-  "New York City": 937,
-  "Capital Region": 661,
+  "New York City": 936,
+  "Capital Region": 659,
   "Mid-Hudson": 453,
   "Central New York": 414,
   "Long Island": 229,
-  "Finger Lakes": 762,
+  "Finger Lakes": 761,
   "North Country": 549,
-  "Southern Tier": 344,
-  "Western New York": 356,
+  "Southern Tier": 346,
+  "Western New York": 355,
   "Mohawk Valley": 431
  },
- "zm_only": 64
+ "zm_only": 62
 }
