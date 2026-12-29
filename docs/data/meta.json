@@ -1,7 +1,7 @@
 {
- "last_run": "2026-12-29 08:06 UTC",
- "last_run_iso": "2026-12-29T08:00:22Z",
- "total": 36647,
+ "last_run": "2026-12-29 08:36 UTC",
+ "last_run_iso": "2026-12-29T08:30:23Z",
+ "total": 36638,
  "sources": {
   "New York Focus": "ok 50",
   "City & State": "ok 18",
@@ -17,7 +17,7 @@
   "Politico": "ok 1",
   "Gotham Gazette": "ok 0",
   "Gothamist": "ok 6",
-  "New York Times": "ok 3",
+  "New York Times": "ok 5",
   "New York Times (nyt)": "ok 15",
   "NY Post Politics": "ok 3",
   "NY Post Metro": "ok 2",
@@ -37,11 +37,11 @@
   "Citizens Budget Commission": "ok 0",
   "Citizens Union": "ok 10",
   "Governor's Office": "ok 16",
-  "Attorney General": "ok 5 new of 25 listed",
+  "Attorney General": "ok 3 new of 25 listed",
   "Comptroller": "ok 4 new of 18 listed",
   "Assembly Speaker": "ok 0 new of 309 listed",
   "Senate Majority Leader": "ok 0 new of 3 listed",
-  "NY Senate": "ERROR HTTPError: HTTP Error 429: ",
+  "NY Senate": "ok 11",
   "NYC Mayor": "ok 0 new",
   "WIVB": "ok 9",
   "WKBW": "ok 29",
@@ -54,7 +54,7 @@
   "WXXI News": "ok 10",
   "FingerLakes1": "ok 29",
   "Finger Lakes Daily News": "ok 10",
-  "The Daily News (Batavia)": "ok 7",
+  "The Daily News (Batavia)": "ok 9",
   "Rochester Beacon": "ok 10",
   "WBNG": "ok 14",
   "WIVT Binghamton": "ok 47",
@@ -79,14 +79,14 @@
   "Adirondack Explorer": "ok 9",
   "WTEN News10": "ok 33",
   "WNYT": "ok 20",
-  "Daily Gazette": "ok 12",
+  "Daily Gazette": "ok 11",
   "Troy Record": "ok 5",
   "Post-Star": "ok 1",
   "WAMC": "ok 10",
   "Hudson Valley One": "ok 20",
   "Yonkers Times": "ok 43",
   "The Examiner News": "ok 10",
-  "Staten Island Advance": "ok 23",
+  "Staten Island Advance": "ok 22",
   "QNS": "ok 18",
   "BK Reader": "ok 17",
   "Bronx Times": "ok 10",
@@ -95,19 +95,19 @@
   "ABC7 New York": "ok 15",
   "NBC New York": "ok 21",
   "Long Island Press": "ok 10",
-  "LI Life & Politics": "ok 10",
+  "LI Life & Politics": "ERROR ReadTimeout: HTTPSConnectionPool(host='www.lilifepolitics.com', port=443): Read timed out. (read timeout=25)",
   "Long Island Business News": "ok 10",
   "RiverheadLOCAL": "ok 10",
   "27east": "ok 47",
-  "Google News: local outlets 1": "ok 86",
+  "Google News: local outlets 1": "ok 85",
   "Google News: local outlets 2": "ok 73",
-  "Google News: local outlets 3": "ok 74",
+  "Google News: local outlets 3": "ok 73",
   "Google News: local outlets 4": "ok 21",
   "Google News: Hochul": "ok 63",
   "Google News: Legislature": "ok 8",
   "Google News: Courts & statewide officials": "ok 17",
   "Google News: State agencies": "ok 2",
-  "Google News: Lawmakers": "ok 12"
+  "Google News: Lawmakers": "ok 14"
  },
  "outlets": [
   "- Emerson Polling",
@@ -181,7 +181,6 @@
   "Atlanta Black Star",
   "Attack of the Fanboy",
   "Attorney General",
-  "Auburn Citizen",
   "Audacy",
   "Aurora News",
   "Avi-Go",
@@ -623,7 +622,6 @@
   "NBC5 Plattsburgh",
   "NCPR: North Country Public Radio",
   "NDTV",
-  "NEWS10 ABC",
   "NH Journal",
   "NJ.com",
   "NPR",
@@ -823,6 +821,7 @@
   "SBC Americas",
   "SBU News",
   "SCCG Management",
+  "SILive.com",
   "SMH.com.au",
   "SSBCrack",
   "SUNY - The State University of New York",
@@ -1113,6 +1112,7 @@
   "WIVT Binghamton",
   "WKBW",
   "WKMG",
+  "WKRC",
   "WKTV",
   "WKZO",
   "WLIW",
@@ -1277,7 +1277,6 @@
   "news.google.com",
   "news3lv.com",
   "newyorkupstate",
-  "niagara-gazette.com",
   "njtoday.news",
   "npr.org",
   "nwitimes.com",
@@ -1406,13 +1405,13 @@
   "NY Assembly"
  ],
  "paywall": {
-  "free": 20759,
+  "free": 20762,
   "hard": 2600,
-  "unknown": 13070,
+  "unknown": 13058,
   "metered": 189,
   "null": 29
  },
- "extracted": 34425,
+ "extracted": 34427,
  "runner": "pi",
  "per_day": {
   "2026-12-16": {
@@ -1441,7 +1440,7 @@
   },
   "2026-12-22": {
    "stories": 1234,
-   "official": 19
+   "official": 18
   },
   "2026-12-23": {
    "stories": 1054,
@@ -1460,19 +1459,19 @@
    "official": 0
   },
   "2026-12-27": {
-   "stories": 376,
+   "stories": 377,
    "official": 0
   },
   "2026-12-28": {
-   "stories": 871,
-   "official": 4
+   "stories": 873,
+   "official": 3
   },
   "2026-12-29": {
-   "stories": 46,
+   "stories": 50,
    "official": 0
   }
  },
- "grouped_stories": 1440,
+ "grouped_stories": 1442,
  "gates": {
   "politics: mayor": 40,
   "letitia james": 25,
@@ -1481,15 +1480,15 @@
   "politics: mamdani": 18,
   "politics: politic": 18,
   "Lawmakers sweep": 17,
-  "politics: statewide": 15,
   "state police": 15,
+  "politics: statewide": 14,
   "politics: democrat": 14,
   "state comptroller": 14,
   "politics: congress": 12,
-  "department of environmental conservation": 11,
+  "department of environmental conservation": 12,
+  "state senator": 11,
   "politics: judge": 10,
   "new york law": 10,
-  "state senator": 10,
   "politics: county executive": 10,
   "state law": 9,
   "politics: city council": 9,
@@ -1509,6 +1508,7 @@
   "public service commission": 4,
   "Courts & statewide officials sweep": 4,
   "ny attorney general": 4,
+  "attorney general james": 4,
   "politics: campaign": 4,
   "thruway": 4,
   "politics: council member": 3,
@@ -1520,7 +1520,6 @@
   "politics: lawsuit": 2,
   "nyserda": 2,
   "unconstitutional": 2,
-  "attorney general james": 2,
   "politics: primary": 2,
   "politics: ruling": 2,
   "politics: federal judge": 2,
@@ -1537,31 +1536,31 @@
   "state ban": 1,
   "second amendment": 1
  },
- "unresolved_links": 65,
+ "unresolved_links": 54,
  "summaries": {
-  "total": 32698,
-  "og": 8318,
-  "none": 3949
+  "total": 32700,
+  "og": 8319,
+  "none": 3938
  },
  "llm": {
   "model": "claude-haiku-5-5",
-  "calls": 10268,
-  "items": 212971,
-  "cost_usd": 6.9999,
-  "last": "2026-12-29T08:00:22Z",
+  "calls": 10271,
+  "items": 213030,
+  "cost_usd": 7.0016,
+  "last": "2026-12-29T08:30:23Z",
   "week": {
-   "classified": 5350,
+   "classified": 5338,
    "unclassified": 0,
    "types": {
-    "other": 2402,
+    "other": 2395,
     "blotter": 816,
-    "policy": 705,
-    "local": 648,
-    "national": 493,
-    "announcement": 241,
-    "campaign": 45
+    "policy": 706,
+    "local": 644,
+    "national": 494,
+    "announcement": 239,
+    "campaign": 44
    },
-   "investigative": 36
+   "investigative": 35
   },
   "by_day": {
    "2026-12-16": {
@@ -1656,11 +1655,11 @@
     "cost_usd": 0.107384
    },
    "2026-12-29": {
-    "calls": 56,
-    "items": 1170,
-    "input_tokens": 268991,
-    "output_tokens": 40996,
-    "cost_usd": 0.03783
+    "calls": 59,
+    "items": 1229,
+    "input_tokens": 283075,
+    "output_tokens": 42550,
+    "cost_usd": 0.039516
    }
   }
  },
@@ -1678,19 +1677,19 @@
  ],
  "local": {
   "local_outlet": 4563,
-  "local_story": 4332,
-  "with_region": 4994
+  "local_story": 4317,
+  "with_region": 4982
  },
  "region_counts": {
-  "New York City": 888,
-  "Capital Region": 621,
+  "New York City": 885,
+  "Capital Region": 622,
   "Mid-Hudson": 437,
   "Long Island": 213,
-  "Finger Lakes": 705,
+  "Finger Lakes": 704,
   "North Country": 510,
-  "Central New York": 398,
+  "Central New York": 400,
   "Southern Tier": 326,
-  "Western New York": 350,
+  "Western New York": 351,
   "Mohawk Valley": 387
  },
  "zm_only": 63
